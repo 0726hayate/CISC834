@@ -26,7 +26,6 @@ usage: python -m measure [units...] -> data/measure/<unit>.json (with units, pri
 
 import collections
 import csv
-import glob
 import json
 import os
 import re
@@ -278,9 +277,18 @@ def one(unit: str) -> dict:
             "bad": tab("side tool file", [(None, "RefactoringMiner", None)] * (bench_name == "swe")),
         }
     path, located = repo(before, after), rm(before, after)
-    for leftover in [] if copilot else glob.glob(f"{tmp}/[ab]/**/*", recursive=True):
-        if os.path.isfile(leftover) and not leftover.endswith(".py" if bench_name == "swe" else ".java"):
-            os.remove(leftover)
+    for top in [] if copilot else (before, after):
+        # Every file under the tree except hidden ones, without entering hidden or linked folders, kept if Python or Java
+        for folder, dirs, names in os.walk(top):
+            dirs[:] = [name for name in dirs if not name.startswith(".")]
+            for name in names:
+                leftover = os.path.join(folder, name)
+                if (
+                    not name.startswith(".")
+                    and os.path.isfile(leftover)
+                    and not name.endswith(".py" if bench_name == "swe" else ".java")
+                ):
+                    os.remove(leftover)
     (old, old_bad), (new, new_bad) = battery(before), battery(after)
     drop = {file for tool, file in old_bad + new_bad if copilot or tool == "DPy"}
     if copilot:

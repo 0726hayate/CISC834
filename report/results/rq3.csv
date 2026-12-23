@@ -116,9 +116,9 @@ Design and complexity smells a person flagged that were removed before the merge
 % of design and complexity smells without a person's comment removed after the writing session,8.970059880239521
 Duplicated blocks flagged by a comment or annotation on their line,35
 Duplicated blocks,15888
-% of design and complexity smells existing rules at default thresholds would flag,9.758364312267657
-"% of design and complexity smells existing rules at default thresholds would flag, lower 95% CI",8.266783550140397
-"% of design and complexity smells existing rules at default thresholds would flag, upper 95% CI",11.249945074394917
+% of design and complexity smells existing rules at default thresholds would flag,12.20957249070632
+"% of design and complexity smells existing rules at default thresholds would flag, lower 95% CI",10.423877546729
+"% of design and complexity smells existing rules at default thresholds would flag, upper 95% CI",13.995267434683639
 % of design and complexity smells in repositories with their own linter configuration,43.83131970260223
 % of design and complexity smells in repositories that enabled a rule covering that kind,2.6719330855018586
 "% of design and complexity smells in repositories that enabled a rule covering that kind, lower 95% CI",1.2338004244793697
@@ -133,8 +133,8 @@ implications: highest % of merged Java pull requests affected by one PMD quickst
 implications: % of Python complex methods the study's rules flagged,30.22113022113022
 implications: % of Python long methods the study's rules flagged,32.4468085106383
 implications: % of Python complex conditionals the study's rules flagged,29.078014184397162
-implications: % of Java complex methods PMD's rules flagged,9.615384615384617
-implications: % of Java complex conditionals PMD's rules flagged,4.060913705583756
+implications: % of Java complex methods PMD's rules flagged,78.84615384615384
+implications: % of Java complex conditionals PMD's rules flagged,38.07106598984771
 implications: Python multifaceted abstraction smells,1890
 implications: Python deficient encapsulation smells,1808
 implications: Python feature envy smells,929
