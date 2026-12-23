@@ -1,25 +1,5 @@
-"""Stage 1: what a change does to code quality.
-
-A unit is a Copilot pull request, from the parent of the agent's first commit to its last commit, on the .py/.java files
-that changed and that the agent's single-parent commits touched (sorted, at most 40, none over 400 kB), or a benchmark
-run <sub>/<task> of inputs/subs.csv: its patch (gold: the developer's fix) on the task's base commit. Both trees go
-through the tool battery and RefactoringMiner. Record data/measure/<unit>.json, tables in pandas split form:
-  id, status              ok | no patch | patch failed | no .py/.java change
-  base, end, added, deleted   Copilot: the change's first and last commit and its changed lines
-  resolved, blank         runs: the task was resolved; an edit command of the run's trajectory typed a line of only
-                          spaces or tabs (None without a trajectory)
-  churn {file, n}         runs: lines added or deleted per patch file
-  counts {kind, tool, rule, file, n}   problems introduced. Copilot: by (kind, tool, rule, file, where) outside every
-                          file a tool could not parse, file kept for smells, rule dropped for duplicates. Runs
-                          (benchmark key): smells by (file, class, method) outside DPy's unparsed files, lint by
-                          (file, rule), duplicates by CPD block (its files joined by ;, its size)
-  bad {side, tool, file}  files a tool could not parse (runs: DPy only; RefactoringMiner when a run was not measured)
-  refs {ref, type, side, file, a, b, what}   RefactoringMiner 3.1.6: a row per location (runs: a row per
-                          refactoring, no location)
-  found {side, kind, tool, rule, file, where, a, b, blk, hit}, lines {file, deleted, added, deleted_left, added_right}
-                          only when RefactoringMiner found a refactoring: problems removed (side before) and introduced
-                          (after), smells at their declaration's lines, hit = the refactorings whose ranges on that side
-                          overlap them; changed lines per file and those inside a refactoring's before or after ranges
+"""Stage 1: what a change does to code quality, per Copilot pull request or benchmark run. The record is
+described in DATA.md.
 
 usage: python -m measure [units...] -> data/measure/<unit>.json (with units, printed instead)
 """

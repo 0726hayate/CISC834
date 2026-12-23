@@ -1,22 +1,6 @@
-"""Stage 0: download into data/raw/ what the later stages read; none of it ships.
-
-Pinned: AgentLogs sessions (risenlab/agentlogs @26d873c4), SWE-bench Verified (@c104f840), Multi-SWE-bench Java
-(@56ff018c), the predictions and results of multi-swe-bench/experiments @6a7d5566 (MopenHands Gemini-2.5-Pro's
-predictions are a Git LFS object, fetched from GitHub's LFS host and checked by sha256). Not pinned: GitHub
-(pull-request commit lists, blobless clones; blobs are fetched when a stage first reads them) and the SWE-bench
-submissions bucket (patches, reports, trajectories). Layout:
-  raw/agentlogs/agent_sessions/*.parquet
-  raw/commits/<pr>.json         {repo, commits: [{sha, parents, login, name, date}]}, oldest first (GitHub lists at
-                                most 250)
-  raw/clones/<owner>__<name>/   every commit a pull request or a task needs
-  raw/hf/swe, raw/hf/mswe       the two benchmarks' task files
-  raw/mswe/<sub>.jsonl, .results.json   a Multi-SWE-bench submission's predictions and results
-  raw/tasks.json                {task: [bench, repo, base commit]}
-  raw/runs/<unit>/patch.diff, report.json, traj.json   a run's patch (gold: the developer's fix), its result, its
-                                trajectory
-With units only those are fetched; files already there are kept. --github holds the code that made data/github/ once
-(people's logins blanked, bot logins kept); it is kept to show how, never to be run again: GitHub has deleted older
-check records, so a new fetch would lose data.
+"""Stage 0: download into data/raw/ what the later stages read; none of it ships. Sources and layout are in
+DATA.md. --github holds the code that made data/github/ once; never run it again, because GitHub has deleted
+older check records.
 
 usage: GITHUB_TOKEN=... python fetch.py [units...] -> data/raw/
 """

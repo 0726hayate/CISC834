@@ -1,39 +1,4 @@
-"""Stage 3: what touched each traced problem's line, for the RQ2 base.
-
-The RQ2 base is the merged traced pull requests of the main and newer models whose repository was measured, with a
-problem of known survival. Lines are followed from the base through every state by git's -U0 hunks (a line keeps its
-identity until a hunk replaces it). A problem is anchored at its introducing state on the line whose key is its where
-(lint and duplicates: the copies in order, that state's new lines first, a blank line holding spaces first for the
-empty key) or on its method's or class's declaration line (smells). Record data/place/<id>.json, tables in pandas
-split form:
-  id, status     ok
-  cfg, ci        linters the repository configures at the base (ruff, flake8, pylint, pmd, checkstyle) and those a
-                 CI workflow runs
-  setup          .github/workflows/copilot-setup-steps at the base names a linter or formatter: lint | other | none
-                 (None: not read)
-  t1 [[k_removed, k_new]]   a removed problem continued by a new one at its removing commit: same kind and rule (any
-                 token count for duplicates), and for lint and duplicates the -U0 hunk maps the one's line onto the
-                 other's and their lines are at least .5 similar (difflib), for smells the class and method map
-                 through RefactoringMiner's rename and move records there; one to one, most similar first
-  units {k, loc, diff, ring, rtypes, how, ann, rl, cover, enkind, enhit}
-    loc          anchored (None in pull requests without an inline comment)
-    diff         the anchor lies in a hunk of the pull request's diff (base to state, -U3) at the introducing state,
-                 at the last state it is present, or at a state an inline comment was made on (None: unknown
-                 survival or never anchored)
-    ring         for removed problems: merge commit | ring 1 (a RefactoringMiner left-side location other than a
-                 method or type declaration overlaps the problem's lines before its removing commit) | ring 2 (only
-                 such declarations do) | file | none | unlocated; rtypes = the refactoring types of that ring
-    how          for removals not by a merge commit, GitHub's compare diff of the removing commit, the problem's
-                 file: deleted | renamed | whitespace only | layout only | changed | no patch | file not in diff | gone
-    ann          a CI annotation (a span of at most 20 lines, else its first line) lands on the anchor
-    rl           lint problems the repository's own Ruff, flake8, pylint or PMD configuration flags at the
-                 introducing state (rule, file, key)
-    cover, enkind, enhit   design and complexity smells of known survival: an introduced lint problem of a mapped
-                 rule on a line naming the smell's method or class while both are present; the configuration
-                 enables a mapped rule; one enabled at a threshold no looser than the default covers it
-  comments {k, who, before}   each inline comment on an anchored problem's line at any time: person | instruction
-                 (@copilot) | reviewer (Copilot's review) | agent (Copilot's reply) | bot; before = posted before the
-                 removing commit
+"""Stage 3: what touched each traced problem's line, for the RQ2 base. The record is described in DATA.md.
 
 usage: GITHUB_TOKEN=... python -m place [ids...] -> data/place/<id>.json (with ids, printed instead)
 """

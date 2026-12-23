@@ -1,26 +1,6 @@
-"""Shared tables and statistics: the trace states, measured changes, problems, traced problems, refactorings and the RQ2 base.
+"""Shared tables and statistics for the report sections; DATA.md lists their columns.
 
 usage: imported by report.data, report.rq1, report.rq2 and report.rq3 (run from the package folder)
-
-states    one row per trace state: id, i, sha, role, merge, session, event, date; lf, pyf, jvf, tf = a lint or quality,
-          Python linter, Java linter, or tests or build check failed at that commit.
-changes   one row per measured change (Copilot PR, benchmark run, developer fix): id, src, sub, task, language, status,
-          lines, ll, l2, lp, smells, lint, dup, problems, any, refd, w293; Copilot: pool columns, level, ok, traced, first,
-          last, month, kept, cfg, ci, setup and, for PRs with a GitHub record, rev, chg, subst, appr, ins, conv, cop, lran,
-          lfail, tfail, pyl, inline, tsub; runs: subs.csv columns, resolved, scratch, blank. Run counts and lines are over
-          production files (of the run's language) only.
-problems  one row per problem a measured change introduced: id, kind, tool, rule, name, group, file.
-units     one row per problem in a trace: the trace and place unit, comment flags cp, cin, crv, cag, cbo (person,
-          @copilot instruction, Copilot reviewer, agent reply, other bot on the line) and cpb, cinb, crvb, cagb, cbob (the
-          same, posted before its removal), fb (flagged before removal), t1, t1r and t1who (fate, removing state and
-          remover when removed problems continued by a new one at the same commit are chained), pf and qf (present while a
-          linter check of its language, or any lint or quality check, failed), name, group, ws (removed by its writing
-          session), fnew, and the PR's columns.
-refs      one row per refactoring: id, ref, type; for changes with line-level data, ni, nl, ns, nd (a new problem, lint,
-          smell or duplicate on its after-side lines), nr (an existing problem removed from its before-side lines), rn (its
-          after-side lines), size (log of 1 + the change's changed lines in that data, all files).
-measured  the Copilot PRs with a measured change; python, java: the benchmark runs of agents.
-rq2       the RQ2 base: units of merged, measured PRs of the seven model levels whose survival is known; prs: their PRs.
 """
 
 from functools import cache

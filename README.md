@@ -2,7 +2,8 @@
 
 Reproduces every number and figure in the report from the stored data in `data/`: tool results per pull request and
 benchmark run (`measure/`), problems traced to the merge (`trace/`), where they were removed and whether review or CI
-could catch them (`place/`), and GitHub records with people's logins blanked (`github/`).
+could catch them (`place/`), and GitHub records with people's logins blanked (`github/`). `DATA.md` describes every
+record.
 
 ## Reproduce the results
 

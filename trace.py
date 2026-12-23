@@ -1,23 +1,5 @@
-"""Stage 2: the life of each problem in a Copilot pull request.
-
-States are the base (parent of the agent's first commit) and every commit from that commit on, each measured with
-measure.tools.battery on the .py/.java files the agent's single-parent commits touched (sorted, at most 40, none over
-400 kB at that state), followed through renames under their last name; a state that changes none of them reuses the
-one before. A problem (kind, tool, rule, file, where) is introduced where its count rises at a single-parent agent
-commit, one unit per new copy, unless a tool could not parse its file on either side; it is removed at the first state
-from which that copy stays absent, states where its file did not parse giving no evidence (survives None when the last
-state did not parse). An agent commit belongs to the latest AgentLogs session of the pull request's tasks created at
-most two minutes after it. Record data/trace/<id>.json, tables in pandas split form:
-  id, status      ok
-  states {sha, role, merge, session, event, date}   base, then every commit from the agent's first
-  files {file, new}   traced files; new = absent at the base under that name
-  units {kind, tool, rule, file, where, intro, survives, removed, who, later, ss}
-                  rule "<n> tokens" for duplicates; who = merge commit | developer | agent, same session | agent, after
-                  a developer comment | agent, after CI | agent, other session (also an agent commit without a
-                  session); later = introduced after the first session's last commit; ss = what started the
-                  introducing session (comment | CI | other)
-  refs {intro, ref, type, file}   RefactoringMiner at each single-parent agent commit, a row per file of each
-                  refactoring (ref numbers them over the pull request)
+"""Stage 2: the life of each problem in a Copilot pull request, from the commit that introduced it to the merge.
+The record is described in DATA.md.
 
 usage: python trace.py [ids...] -> data/trace/<id>.json (with ids, printed instead)
 """
