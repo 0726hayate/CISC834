@@ -1,0 +1,10 @@
+by,group,trace,matched
+% remaining by kind,design,88.39451672862454,88.98374459127587
+% remaining by kind,duplicate,73.08660624370594,77.7502510880482
+% remaining by kind,lint,81.32418816711197,82.8965909706791
+% remaining by kind,smell,88.94512255631636,89.99899588312078
+removals after the writing session by remover,developer,7502.0,7735.0
+removals after the writing session by remover,"agent, after a developer comment",6328.0,5381.0
+removals after the writing session by remover,"agent, other session",2152.0,1868.0
+removals after the writing session by remover,merge commit,1066.0,1093.0
+removals after the writing session by remover,"agent, after CI",2.0,2.0

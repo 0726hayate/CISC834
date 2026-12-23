@@ -1,0 +1,204 @@
+kind,name,problems,reviewer,person,both
+duplicate,Duplicated block,6976,16,12,3
+lint,ARG001,428,3,3,0
+lint,ARG002,424,4,2,2
+lint,ARG003,3,0,0,0
+lint,ARG004,8,0,0,0
+lint,ARG005,180,0,0,0
+lint,AssignmentInOperand,8,0,0,0
+lint,AvoidAccessibilityAlteration,49,0,0,0
+lint,AvoidBranchingStatementAsLastInLoop,1,0,0,0
+lint,AvoidCatchingGenericException,13,0,0,0
+lint,AvoidDollarSigns,3,0,0,0
+lint,AvoidInstanceofChecksInCatchClause,2,0,0,0
+lint,AvoidStringBufferField,1,0,0,0
+lint,AvoidUsingHardCodedIP,24,0,0,0
+lint,AvoidUsingVolatile,32,1,0,0
+lint,B006,24,0,1,0
+lint,B007,31,3,1,0
+lint,B008,51,1,0,0
+lint,B009,4,0,0,0
+lint,B010,8,0,0,0
+lint,B011,3,0,0,0
+lint,B017,14,0,0,0
+lint,B018,20,0,0,0
+lint,B019,1,0,0,0
+lint,B023,5,0,1,0
+lint,B027,3,0,0,0
+lint,B028,12,0,0,0
+lint,B033,1,0,0,0
+lint,B904,122,3,0,0
+lint,B905,38,0,0,0
+lint,C901,323,0,2,0
+lint,CheckResultSet,5,0,0,0
+lint,ClassNamingConventions,3,0,0,0
+lint,ClassWithOnlyPrivateConstructorsShouldBeFinal,16,0,0,0
+lint,CloseResource,37,0,0,0
+lint,CognitiveComplexity,110,0,2,0
+lint,CompareObjectsWithEquals,6,0,0,0
+lint,ConstantsInInterface,1,0,0,0
+lint,ControlStatementBraces,180,4,3,1
+lint,CouplingBetweenObjects,22,0,0,0
+lint,CyclomaticComplexity,135,0,2,0
+lint,DanglingJavadoc,4,0,0,0
+lint,DataClass,33,0,0,0
+lint,DoubleBraceInitialization,2,0,0,0
+lint,E101,2,0,0,0
+lint,E402,260,4,0,0
+lint,E501,10734,105,45,8
+lint,E701,19,0,0,0
+lint,E702,4,1,0,0
+lint,E712,15,3,0,0
+lint,E713,1,0,0,0
+lint,E721,10,0,0,0
+lint,E722,14,3,0,0
+lint,E731,11,0,1,0
+lint,E741,18,0,0,0
+lint,ERA001,297,2,0,0
+lint,EmptyCatchBlock,35,2,0,0
+lint,EmptyControlStatement,1,0,0,0
+lint,ExcessiveParameterList,2,0,0,0
+lint,F401,525,93,2,1
+lint,F403,73,0,0,0
+lint,F405,309,3,1,0
+lint,F523,3,0,0,0
+lint,F541,134,1,0,0
+lint,F811,14,0,0,0
+lint,F821,104,2,0,0
+lint,F841,80,6,1,1
+lint,FinalFieldCouldBeStatic,2,0,0,0
+lint,FinalParameterInAbstractMethod,3,0,0,0
+lint,ForLoopCanBeForeach,7,0,0,0
+lint,FormalParameterNamingConventions,2,0,0,0
+lint,GodClass,34,0,0,0
+lint,GuardLogStatement,189,1,1,0
+lint,IdenticalCatchBranches,3,0,0,0
+lint,ImplicitSwitchFallThrough,6,0,0,0
+lint,InstantiableUtilityClass,111,0,0,0
+lint,LambdaCanBeMethodReference,2,0,0,0
+lint,LiteralsFirstInComparisons,84,1,2,1
+lint,LocalVariableNamingConventions,31,0,0,0
+lint,LooseCoupling,87,1,0,0
+lint,MethodNamingConventions,596,1,3,0
+lint,MissingOverride,3,0,0,0
+lint,NPathComplexity,35,0,0,0
+lint,NoPackage,16,0,0,0
+lint,NonExhaustiveSwitch,4,0,0,0
+lint,NonThreadSafeSingleton,3,0,0,0
+lint,OneDeclarationPerLine,2,0,0,0
+lint,PLC0206,2,0,0,0
+lint,PLC0207,6,0,0,0
+lint,PLC0415,2032,19,6,1
+lint,PLC1802,1,0,0,0
+lint,PLE0605,1,0,0,0
+lint,PLR0133,1,0,0,0
+lint,PLR0402,22,0,0,0
+lint,PLR0911,84,0,0,0
+lint,PLR0912,219,0,2,0
+lint,PLR0913,203,0,0,0
+lint,PLR0915,166,0,1,0
+lint,PLR1704,1,0,0,0
+lint,PLR1711,14,0,0,0
+lint,PLR1714,7,0,0,0
+lint,PLR1722,7,0,0,0
+lint,PLR1730,11,0,0,0
+lint,PLR2004,1769,10,7,1
+lint,PLR5501,23,0,0,0
+lint,PLW0108,25,0,0,0
+lint,PLW0177,2,0,0,0
+lint,PLW0211,1,0,0,0
+lint,PLW0602,17,0,0,0
+lint,PLW0603,67,1,0,0
+lint,PLW1508,15,0,0,0
+lint,PLW1509,1,0,0,0
+lint,PLW1510,92,0,2,0
+lint,PLW1641,1,0,0,0
+lint,PLW2901,74,1,1,0
+lint,PLW3301,4,0,0,0
+lint,PackageCase,27,0,0,0
+lint,PreserveStackTrace,18,0,0,0
+lint,ProtectedMemberInFinalClass,1,0,0,0
+lint,RET501,21,0,0,0
+lint,RET503,8,0,0,0
+lint,RET504,111,2,0,0
+lint,RET505,145,0,0,0
+lint,RET506,9,0,0,0
+lint,RET507,8,0,0,0
+lint,RET508,6,0,0,0
+lint,ReturnEmptyCollectionRatherThanNull,17,0,0,0
+lint,SIM101,3,0,0,0
+lint,SIM102,80,0,1,0
+lint,SIM103,18,0,1,0
+lint,SIM105,74,1,0,0
+lint,SIM108,27,0,0,0
+lint,SIM110,10,0,0,0
+lint,SIM112,1,0,0,0
+lint,SIM113,3,0,0,0
+lint,SIM114,18,1,0,0
+lint,SIM115,1,0,0,0
+lint,SIM116,1,0,0,0
+lint,SIM117,69,1,0,0
+lint,SIM118,17,0,0,0
+lint,SIM201,1,0,0,0
+lint,SIM212,1,0,0,0
+lint,SIM300,10,0,0,0
+lint,SIM905,17,0,0,0
+lint,SIM910,13,0,0,0
+lint,SimplifyBooleanReturns,10,0,0,0
+lint,SingletonClassReturningNewInstance,1,0,0,0
+lint,SingularField,13,1,0,0
+lint,TooManyMethods,134,0,1,0
+lint,TypeParameterNamingConventions,2,0,0,0
+lint,UncommentedEmptyConstructor,17,0,0,0
+lint,UncommentedEmptyMethodBody,63,0,0,0
+lint,UnnecessaryAnnotationValueElement,8,0,1,0
+lint,UnnecessaryConstructor,2,0,0,0
+lint,UnnecessaryFullyQualifiedName,45,0,0,0
+lint,UnnecessaryImport,92,6,0,0
+lint,UnnecessaryModifier,12,1,0,0
+lint,UnnecessaryReturn,1,0,0,0
+lint,UnusedFormalParameter,14,0,1,0
+lint,UnusedLocalVariable,48,0,0,0
+lint,UnusedPrivateField,23,0,0,0
+lint,UnusedPrivateMethod,9,0,0,0
+lint,UnusedReturnValue,3,0,0,0
+lint,UseCollectionIsEmpty,5,0,0,0
+lint,UseLocaleWithCaseConversions,38,1,1,0
+lint,UseStandardCharsets,10,0,0,0
+lint,UselessParentheses,66,0,0,0
+lint,UselessQualifiedThis,2,0,0,0
+lint,VariableCanBeInlined,17,0,0,0
+lint,W191,1014,6,0,0
+lint,W291,360,0,0,0
+lint,W292,26,0,0,0
+lint,W293,8286,21,0,0
+smell,Broken hierarchy,72,0,0,0
+smell,Broken modularization,55,0,0,0
+smell,Complex conditional,173,0,2,0
+smell,Complex method,869,0,10,0
+smell,Cyclically-dependent modularization,12,0,0,0
+smell,Deficient encapsulation,498,0,4,0
+smell,Empty catch block,490,0,7,0
+smell,Empty catch clause,48,0,0,0
+smell,Excessive dependency,3,0,0,0
+smell,Feature envy,379,0,0,0
+smell,Global state,18,0,0,0
+smell,Hard-wired dependency,1,0,0,0
+smell,Imperative abstraction,9,0,0,0
+smell,Insufficient modularization,48,0,0,0
+smell,Law of demeter violation,2,0,0,0
+smell,Long identifier,4572,1,16,0
+smell,Long lambda function,27,0,1,0
+smell,Long message chain,122,0,0,0
+smell,Long method,359,0,3,0
+smell,Long parameter list,228,0,0,0
+smell,Long statement,8402,4,79,0
+smell,Magic number,6973,12,21,0
+smell,Missing default,7,0,0,0
+smell,Missing hierarchy,2,0,0,0
+smell,Multifaceted abstraction,586,0,3,0
+smell,Rebellious hierarchy,15,0,0,0
+smell,Type blind conversion,1,0,0,0
+smell,Unnecessary abstraction,268,0,0,0
+smell,Unutilized abstraction,440,0,0,0
+smell,Wide hierarchy,6,0,0,0

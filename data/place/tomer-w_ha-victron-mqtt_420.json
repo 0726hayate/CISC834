@@ -1,0 +1,1 @@
+{"id": "tomer-w_ha-victron-mqtt_420", "status": "ok", "cfg": ["pylint", "ruff"], "ci": [], "setup": "none", "t1": [], "units": {"columns": ["k", "loc", "diff", "ring", "rtypes", "how", "ann", "rl", "cover", "enkind", "enhit"], "data": [[0, null, 1, null, null, null, false, false, null, null, null]]}, "comments": {"columns": ["k", "who", "before"], "data": []}}

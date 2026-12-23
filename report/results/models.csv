@@ -1,0 +1,19 @@
+level,model,prs
+claude-haiku-4.5,claude-haiku-4.5,13
+claude-opus-4.5,claude-opus-4.5,689
+claude-opus-4.6,claude-opus-4.6,844
+claude-sonnet-4.5,claude-sonnet-4.5,1413
+claude-sonnet-4.6,claude-sonnet-4.6,1478
+gpt-5.1-codex-max,gpt-5.1-codex-max,59
+gpt-5.2-codex,gpt-5.2-codex,60
+gpt-5.3-codex,gpt-5.3-codex,1452
+gpt-5.4,gpt-5.4,782
+gpt-5.6-luna,gpt-5.6-luna,57
+gpt-5.6-terra,gpt-5.6-terra,55
+gpt-6-astra,gpt-6-astra,13
+newer releases,claude-opus-4.7,98
+newer releases,claude-opus-4.8,79
+newer releases,claude-opus-5,55
+newer releases,claude-sonnet-5,95
+newer releases,gpt-5.5,92
+newer releases,gpt-5.6-sol,71

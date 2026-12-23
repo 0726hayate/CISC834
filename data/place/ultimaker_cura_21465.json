@@ -1,0 +1,1 @@
+{"id": "ultimaker_cura_21465", "status": "ok", "cfg": ["pylint"], "ci": [], "setup": "none", "t1": [], "units": {"columns": ["k", "loc", "diff", "ring", "rtypes", "how", "ann", "rl", "cover", "enkind", "enhit"], "data": [[0, null, 1, "none", [], "changed", false, false, null, null, null]]}, "comments": {"columns": ["k", "who", "before"], "data": []}}

@@ -1,0 +1,16 @@
+smell,problems
+Unutilized abstraction,540
+Unnecessary abstraction,349
+Deficient encapsulation,179
+Global state,96
+Broken modularization,47
+LooseCoupling,40
+Broken hierarchy,16
+Cyclically-dependent modularization,12
+Insufficient modularization,11
+Hard-wired dependency,5
+CouplingBetweenObjects,5
+Imperative abstraction,4
+Rebellious hierarchy,3
+Law of demeter violation,1
+Abstract function call from constructor,1

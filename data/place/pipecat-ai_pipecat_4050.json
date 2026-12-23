@@ -1,0 +1,1 @@
+{"id": "pipecat-ai_pipecat_4050", "status": "ok", "cfg": ["ruff"], "ci": ["ruff"], "setup": "none", "t1": [], "units": {"columns": ["k", "loc", "diff", "ring", "rtypes", "how", "ann", "rl", "cover", "enkind", "enhit"], "data": [[0, true, 1, "none", [], "changed", false, false, null, null, null]]}, "comments": {"columns": ["k", "who", "before"], "data": [[0, "person", true]]}}

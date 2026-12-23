@@ -1,0 +1,100 @@
+type,copilot,benchmark
+Add Parameter,2118,2503
+Extract Variable,1839,4751
+Change Return Type,1774,1203
+Rename Variable,1656,1284
+Add Method Annotation,1333,1306
+Remove Method Annotation,1053,1384
+Extract Method,982,383
+Change Method Access Modifier,754,26
+Move Method,734,1008
+Rename Method,698,274
+Change Variable Type,670,14
+Move Class,612,50
+Remove Class Annotation,544,25
+Modify Method Annotation,510,128
+Rename Parameter,483,207
+Remove Parameter,465,351
+Inline Variable,451,496
+Add Class Annotation,354,853
+Extract And Move Method,340,208
+Add Attribute Annotation,333,0
+Move Attribute,289,46
+Remove Attribute Annotation,274,0
+Parameterize Variable,258,87
+Rename Attribute,230,26
+Move And Rename Method,225,57
+Change Parameter Type,212,0
+Remove Parameter Annotation,207,0
+Change Attribute Type,201,0
+Add Parameter Annotation,197,0
+Encapsulate Attribute,182,85
+Remove Method Modifier,158,173
+Invert Condition,146,419
+Add Attribute Modifier,129,0
+Move Code,118,6
+Extract Class,106,11
+Change Class Access Modifier,104,0
+Localize Parameter,102,8
+Replace Variable With Attribute,102,16
+Change Attribute Access Modifier,101,0
+Replace Conditional With Ternary,93,265
+Replace Attribute With Variable,89,7
+Add Method Modifier,88,401
+Modify Class Annotation,86,56
+Change Type Declaration Kind,86,1
+Rename Class,85,27
+Extract Attribute,83,4
+Pull Up Method,80,66
+Merge Conditional,79,159
+Split Conditional,70,325
+Move And Rename Class,68,3
+Add Parameter Modifier,63,0
+Pull Up Attribute,55,12
+Modify Attribute Annotation,49,0
+Reorder Parameter,49,36
+Add Variable Modifier,46,0
+Inline Method,42,37
+Try With Resources,40,7
+Parameterize Attribute,39,31
+Remove Attribute Modifier,37,0
+Move Source Folder,36,0
+Push Down Method,31,81
+Add Class Modifier,27,1
+Extract Superclass,20,3
+Remove Variable Modifier,20,0
+Change Thrown Exception Type,19,0
+Remove Thrown Exception Type,19,0
+Remove Class Modifier,19,11
+Add Thrown Exception Type,19,0
+Merge Variable,17,134
+Remove Parameter Modifier,15,0
+Move And Rename Attribute,14,0
+Split Method,14,0
+Merge Method,14,0
+Split Parameter,13,12
+Rename Package,12,0
+Modify Parameter Annotation,11,0
+Move And Inline Method,11,18
+Replace Pipeline With Loop,9,0
+Move Package,7,0
+Add Variable Annotation,7,0
+Assert Throws,6,2
+Merge Parameter,6,0
+Merge Class,5,2
+Split Attribute,5,0
+Push Down Attribute,4,1
+Move Annotation,4,0
+Replace Anonymous With Lambda,4,0
+Extract Subclass,3,3
+Merge Package,3,0
+Remove Variable Annotation,3,0
+Replace Generic With Diamond,3,0
+Inline Attribute,2,20
+Replace Loop With Pipeline,2,0
+Extract Fixture,2,0
+Split Class,1,2
+Split Package,1,0
+Merge Catch,1,0
+Replace Conditional With Assumption,1,0
+Split Variable,1,0

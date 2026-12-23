@@ -1,0 +1,120 @@
+description,value
+Largest % distance of any model from the average for long statements and magic numbers,10.680793206192085
+mini-SWE-agent models that differed from the average for long statements,11
+mini-SWE-agent models compared for long statements,26
+mini-SWE-agent models with no difference for long statements,15
+RR of GPT-5.2 for long statements under mini-SWE-agent,1.7074908672975624
+RR of Gemini 2.0 Flash for long statements under mini-SWE-agent,0.4991066791264366
+RR of GPT-5 mini for empty catch blocks under mini-SWE-agent,2.619605075344863
+RR of GPT-5 for empty catch blocks under mini-SWE-agent,1.9652676930215252
+RR of GPT-5.2 for empty catch blocks under mini-SWE-agent,1.5224190976218717
+RR of Claude Opus 4.5 for empty catch blocks under mini-SWE-agent,0.6430132707793056
+RR of Claude Sonnet 4.5 for empty catch blocks under mini-SWE-agent,0.5569392373861619
+RR of GPT-5.2 for duplicated blocks under mini-SWE-agent,0.6754413119930449
+% of GPT-5.4's deficient encapsulation in files present at the base,55.35714285714286
+% of GPT-5.4's feature envy in files present at the base,75.29411764705883
+Lowest % of a Claude model's deficient encapsulation in files present at the base,15.407854984894259
+Highest % of a Claude model's deficient encapsulation in files present at the base,38.429752066115704
+Lowest % of a Claude model's feature envy in files present at the base,21.830985915492956
+Highest % of a Claude model's feature envy in files present at the base,27.204030226700255
+RR of GPT-5.4 for deficient encapsulation in existing files,1.8408298489151338
+RR of GPT-5.4 for feature envy in existing files,1.774737588371507
+RR of Opus 4.6 for deficient encapsulation in new files,1.3265777493240445
+RR of Opus 4.6 for feature envy in new files,1.5805984072763044
+RR of Opus 4.6 for multifaceted abstraction in new files,1.4240268444160062
+% of Sonnet 4.5's traced problems in style and conventions,35.89004791913838
+RR of W293 in the patch for runs whose edit commands had whitespace on blank lines,8.880446266214129
+"RR of W293 in the patch for runs whose edit commands had whitespace on blank lines, lower 95% CI",7.228153318609887
+"RR of W293 in the patch for runs whose edit commands had whitespace on blank lines, upper 95% CI",10.910439003012627
+RR of GPT-5.4 for Extract Method,1.9479440879237835
+RR of GPT-5.3 Codex for Extract Method,1.5014986272406443
+RR of Sonnet 4.5 for Extract Method,0.5469646291777309
+RR of Sonnet 4.6 for Extract Method,0.6716803970113764
+Lowest RR of GPT-5.3 Codex among the other top-ten types it made more often,1.2194329095753718
+Highest RR of GPT-5.3 Codex among the other top-ten types it made more often,1.3444750182584315
+Lowest RR of a GPT-5 model above the average for Extract Variable under mini-SWE-agent,1.450454906501336
+Highest RR of a GPT-5 model above the average for Extract Variable under mini-SWE-agent,2.444438058903505
+Copilot refactorings with line-level data,22671
+% of Copilot refactorings with a new problem on their lines,51.43134400776322
+Lowest % with a new problem among the ten most frequent types,27.7569392348087
+Highest % with a new problem among the ten most frequent types,76.03969754253308
+% of refactorings with a new problem that are of the ten most frequent types,60.41166380789023
+RR of Rename Method for a new problem at equal size,1.4460948635597037
+RR of Extract Variable for a new problem at equal size,1.3919638303294668
+RR of Rename Variable for a new problem at equal size,1.351503413151252
+RR of Add Parameter for a new problem at equal size,1.1740041696736743
+RR of Change Return Type for a new problem at equal size,0.6774541151736612
+RR of Add Method Annotation for a new problem at equal size,0.5770793667271292
+SWE-bench Verified: % of agents' refactorings that had a new problem,35.04760908234802
+SWE-bench Verified: % of developers' refactorings that had a new problem,32.82674772036474
+SWE-bench Verified: RR of agents' refactorings that had a new problem,1.1542434691831662
+"SWE-bench Verified: RR of agents' refactorings that had a new problem, lower 95% CI",0.9227605578871079
+"SWE-bench Verified: RR of agents' refactorings that had a new problem, upper 95% CI",1.4437959823538362
+SWE-bench Verified: % of agents' refactorings that removed a problem,16.537616406822224
+SWE-bench Verified: % of developers' refactorings that removed a problem,23.10030395136778
+SWE-bench Verified: RR of agents' refactorings that removed a problem,0.6383861140599056
+"SWE-bench Verified: RR of agents' refactorings that removed a problem, lower 95% CI",0.43003073895554617
+"SWE-bench Verified: RR of agents' refactorings that removed a problem, upper 95% CI",0.9476923245401662
+Multi-SWE-bench Java: % of agents' refactorings that had a new problem,34.987384356602185
+Multi-SWE-bench Java: % of developers' refactorings that had a new problem,44.690265486725664
+Multi-SWE-bench Java: RR of agents' refactorings that had a new problem,0.8032021461649461
+"Multi-SWE-bench Java: RR of agents' refactorings that had a new problem, lower 95% CI",0.5221218524556815
+"Multi-SWE-bench Java: RR of agents' refactorings that had a new problem, upper 95% CI",1.2355998596299613
+Multi-SWE-bench Java: % of agents' refactorings that removed a problem,34.959349593495936
+Multi-SWE-bench Java: % of developers' refactorings that removed a problem,30.53097345132743
+Multi-SWE-bench Java: RR of agents' refactorings that removed a problem,2.0291734168696727
+"Multi-SWE-bench Java: RR of agents' refactorings that removed a problem, lower 95% CI",1.2718732761130709
+"Multi-SWE-bench Java: RR of agents' refactorings that removed a problem, upper 95% CI",3.2373860140485324
+LR per df of the model for a patch with a problem,2.4377901444551755
+LR per df of the harness for a patch with a problem,1.8856146515727232
+LR per df of the interaction for a patch with a problem,1.1152169206393105
+LR per df of the model for problems per patch,38.32487362184388
+LR per df of the harness for problems per patch,8.145455851539406
+LR per df of the interaction for problems per patch,55.935244734021666
+LR per df of the model for a Java patch with a refactoring,1.1270254419303207
+LR per df of the harness for a Java patch with a refactoring,8.051933692391117
+LR per df of the interaction for a Java patch with a refactoring,1.697840904184008
+Smells that could be compared between harnesses,12
+RR of mini-SWE-agent for complex methods,0.7624137066230956
+RR of Tools for duplicated blocks,1.628174350952053
+RR of MopenHands for a Java design smell,2.3195597583857963
+RR of MSWE-agent for a Java design smell,1.6707844689901565
+RR of MagentLess for a Java design smell,0.2580322591530361
+RR of MagentLess for Java Extract Variable,1.8234938089881294
+RR of Tools for test or scratch files,6.2900752370346895
+RR of OpenHands for test or scratch files,5.801457669601488
+RR of mini-SWE-agent for test or scratch files,5.090224520502393
+RR of SWE-agent for test or scratch files,0.43559342433296416
+RR of EPAM AI/Run for test or scratch files,0.012359154983120216
+% of Claude Sonnet 4 patches with test or scratch files under Bloop,94.36325678496868
+Lowest % of Claude Sonnet 4 patches with test or scratch files under the four other harnesses,1.4056224899598393
+Highest % of Claude Sonnet 4 patches with test or scratch files under the four other harnesses,1.8518518518518516
+Comparisons possible for the models present in Copilot and mini-SWE-agent,34
+RR of Sonnet 4.5 for Extract Method under mini-SWE-agent,0.4410193703422366
+RR of Opus 4.5 for long statements in Copilot,0.9222049570923888
+RR of Opus 4.5 for long statements under mini-SWE-agent,1.4301597480752006
+RR of agents' Python patches for a problem against the developers' fixes,1.5243575125877586
+"RR of agents' Python patches for a problem against the developers' fixes, lower 95% CI",1.3711492194213921
+"RR of agents' Python patches for a problem against the developers' fixes, upper 95% CI",1.6946848623545854
+Model and harness combinations whose CI excludes 1 against the developers,59
+Model and harness combinations compared with the developers,62
+% of agents' Python patches with E501,24.2382684395683
+% of developers' Python fixes with E501,6.2248995983935735
+RR of agents' Python patches for E501,3.6387756229845354
+% of agents' Python patches with W293,12.002862083358178
+% of developers' Python fixes with W293,0.0
+"RR of agents' Python patches for a problem other than E501, W293 and W291",1.2527418533325354
+RR of agents' Python patches for a smell or duplicated block,1.120346942747585
+"RR of agents' Python patches for a smell or duplicated block, lower 95% CI",0.9881126071591783
+"RR of agents' Python patches for a smell or duplicated block, upper 95% CI",1.2702775605024335
+RR of agents' Java patches for a problem against the developers' fixes,0.9582341191358372
+"RR of agents' Java patches for a problem against the developers' fixes, lower 95% CI",0.8209937539461968
+"RR of agents' Java patches for a problem against the developers' fixes, upper 95% CI",1.1184160934995473
+"implications: % of problems in merged Python PRs that are whitespace (W191, W291, W293, W391)",17.804868579415302
+implications: % of problems in merged Python PRs that are long lines (E501),18.77314904686105
+implications: merged Python PRs whose setup steps installed a linter or formatter,37
+implications: repositories of those PRs,21
+implications: those PRs that introduced whitespace,1
+implications: % of merged Python PRs without setup steps that introduced whitespace,16.06351550960118
+"implications: % of merged Python PRs without setup steps that introduced whitespace, lower 95% CI",14.272409820991886
+"implications: % of merged Python PRs without setup steps that introduced whitespace, upper 95% CI",17.854621198210477

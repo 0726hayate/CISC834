@@ -1,0 +1,1 @@
+{"id": "collei-monitor_collei_1", "status": "ok", "cfg": [], "ci": [], "setup": "none", "t1": [], "units": {"columns": ["k", "loc", "diff", "ring", "rtypes", "how", "ann", "rl", "cover", "enkind", "enhit"], "data": [[0, null, null, null, null, null, false, false, null, null, null]]}, "comments": {"columns": ["k", "who", "before"], "data": []}}

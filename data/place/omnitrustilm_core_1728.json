@@ -1,0 +1,1 @@
+{"id": "omnitrustilm_core_1728", "status": "ok", "cfg": [], "ci": [], "setup": "none", "t1": [], "units": {"columns": ["k", "loc", "diff", "ring", "rtypes", "how", "ann", "rl", "cover", "enkind", "enhit"], "data": [[0, true, null, "merge commit", [], null, false, false, null, null, null]]}, "comments": {"columns": ["k", "who", "before"], "data": []}}

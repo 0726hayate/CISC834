@@ -1,0 +1,1 @@
+{"id": "frenck_python-peblar_425", "status": "ok", "cfg": ["pylint", "ruff"], "ci": ["pylint", "ruff"], "setup": "none", "t1": [], "units": {"columns": ["k", "loc", "diff", "ring", "rtypes", "how", "ann", "rl", "cover", "enkind", "enhit"], "data": [[0, null, 1, null, null, null, false, false, null, null, null]]}, "comments": {"columns": ["k", "who", "before"], "data": []}}

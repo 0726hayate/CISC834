@@ -1,0 +1,26 @@
+description,value
+Copilot pull requests drawn,7490
+Copilot pull requests with a measured change,7405
+Repositories of the pull requests with a measured change,3312
+Benchmark runs,39042
+SWE-bench Verified runs (Figure 1),35363
+Multi-SWE-bench Java runs (Figure 1),3679
+1st percentile of the agent's first commit dates,2025-11-26 08:47:55.110000128+00:00
+99th percentile of the agent's first commit dates,2026-09-23 18:42:49.300000+00:00
+Year of the 1st percentile of the agent's first commit dates,2025
+Year of the 99th percentile of the agent's first commit dates,2026
+% of the agent's first commits between the 1st and 99th percentiles,97.99457994579946
+Pull requests of the six most used models,6658
+Pull requests of the newer models,490
+Pull requests of the remaining models,257
+Fewest pull requests of a remaining model,13
+Most pull requests of a remaining model,60
+SWE-bench Verified issues (developer fixes),500
+Repositories of the SWE-bench Verified issues,12
+SWE-bench Verified submissions,74
+SWE-bench Verified submissions that are accepted entries,70
+SWE-bench Verified tasks with a run,499
+SWE-bench Verified models with more than one harness,11
+SWE-bench Verified models under mini-SWE-agent,26
+Multi-SWE-bench Java tasks with a run,128
+statistics: exponent of changed lines in the number of problems per Copilot pull request,0.8939399196959447

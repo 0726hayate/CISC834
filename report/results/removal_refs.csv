@@ -1,0 +1,863 @@
+name,type,refactorings
+ARG001,Add Parameter,19
+ARG001,Remove Parameter,19
+ARG001,Rename Method,10
+ARG001,Rename Parameter,9
+ARG001,Add Method Annotation,3
+ARG001,Change Return Type,3
+ARG001,Move And Inline Method,1
+ARG002,Add Parameter,17
+ARG002,Add Method Annotation,13
+ARG002,Rename Method,8
+ARG002,Remove Parameter,7
+ARG002,Rename Parameter,4
+ARG002,Change Return Type,3
+ARG002,Rename Class,3
+ARG002,Reorder Parameter,3
+ARG002,Invert Condition,2
+ARG002,Modify Method Annotation,2
+ARG004,Change Return Type,5
+ARG004,Remove Parameter,4
+ARG004,Rename Parameter,1
+ARG005,Extract Method,5
+ARG005,Remove Parameter,3
+ARG005,Add Parameter,2
+ARG005,Extract And Move Method,2
+ARG005,Localize Parameter,1
+ARG005,Rename Method,1
+AssignmentInOperand,Add Parameter,3
+AssignmentInOperand,Remove Parameter,3
+AssignmentInOperand,Rename Method,3
+AssignmentInOperand,Reorder Parameter,3
+AvoidAccessibilityAlteration,Remove Method Annotation,7
+AvoidAccessibilityAlteration,Move Code,4
+AvoidAccessibilityAlteration,Change Method Access Modifier,3
+AvoidAccessibilityAlteration,Extract Class,3
+AvoidAccessibilityAlteration,Move Method,3
+AvoidAccessibilityAlteration,Replace Variable With Attribute,2
+AvoidCatchingGenericException,Extract Method,1
+AvoidCatchingGenericException,Inline Method,1
+AvoidCatchingGenericException,Move And Inline Method,1
+AvoidInstanceofChecksInCatchClause,Extract Method,4
+AvoidInstanceofChecksInCatchClause,Extract Variable,1
+AvoidUsingHardCodedIP,Rename Method,6
+AvoidUsingVolatile,Rename Attribute,2
+AvoidUsingVolatile,Add Attribute Modifier,1
+AvoidUsingVolatile,Change Attribute Type,1
+AvoidUsingVolatile,Remove Attribute Modifier,1
+B007,Extract Method,2
+B007,Rename Variable,2
+B007,Extract Variable,1
+B008,Reorder Parameter,6
+B008,Add Parameter,1
+B009,Extract Method,2
+B010,Move And Rename Class,6
+B010,Extract Variable,2
+B027,Rename Parameter,2
+B904,Change Return Type,2
+B904,Extract Method,2
+B904,Extract Variable,1
+B904,Move Method,1
+B904,Remove Parameter,1
+B904,Replace Conditional With Ternary,1
+B904,Split Conditional,1
+B905,Add Class Annotation,1
+B905,Change Return Type,1
+B905,Extract And Move Method,1
+B905,Move And Rename Class,1
+B905,Move Code,1
+B905,Replace Variable With Attribute,1
+Broken hierarchy,Remove Method Annotation,2
+Broken hierarchy,Remove Parameter,2
+Broken hierarchy,Rename Variable,2
+Broken hierarchy,Change Attribute Type,1
+Broken hierarchy,Change Return Type,1
+Broken hierarchy,Change Variable Type,1
+Broken hierarchy,Extract Method,1
+Broken hierarchy,Modify Method Annotation,1
+Broken hierarchy,Move And Inline Method,1
+Broken hierarchy,Rename Parameter,1
+Broken modularization,Remove Parameter,2
+Broken modularization,Add Attribute Modifier,1
+Broken modularization,Change Attribute Access Modifier,1
+Broken modularization,Change Attribute Type,1
+Broken modularization,Change Return Type,1
+Broken modularization,Inline Method,1
+Broken modularization,Move Attribute,1
+Broken modularization,Remove Method Annotation,1
+C901,Change Return Type,19
+C901,Extract Method,12
+C901,Add Parameter,9
+C901,Remove Parameter,5
+C901,Inline Method,2
+C901,Invert Condition,2
+C901,Move And Rename Class,2
+C901,Remove Method Annotation,2
+C901,Rename Parameter,2
+C901,Replace Conditional With Ternary,2
+C901,Add Method Annotation,1
+C901,Extract And Move Method,1
+C901,Merge Conditional,1
+C901,Move And Rename Method,1
+C901,Move Code,1
+C901,Remove Method Modifier,1
+C901,Rename Method,1
+C901,Split Conditional,1
+CheckResultSet,Assert Throws,1
+CloseResource,Assert Throws,3
+CloseResource,Change Variable Type,2
+CloseResource,Invert Condition,1
+CloseResource,Rename Variable,1
+CognitiveComplexity,Extract Method,7
+CognitiveComplexity,Rename Method,5
+CognitiveComplexity,Move Method,3
+CognitiveComplexity,Change Parameter Type,2
+CognitiveComplexity,Change Return Type,2
+CognitiveComplexity,Add Parameter,1
+CognitiveComplexity,Add Parameter Annotation,1
+CognitiveComplexity,Add Variable Modifier,1
+CognitiveComplexity,Change Class Access Modifier,1
+CognitiveComplexity,Inline Method,1
+CognitiveComplexity,Merge Variable,1
+CognitiveComplexity,Move And Rename Class,1
+CognitiveComplexity,Move And Rename Method,1
+CognitiveComplexity,Move Package,1
+CognitiveComplexity,Remove Method Annotation,1
+CognitiveComplexity,Rename Parameter,1
+Complex conditional,Extract Method,6
+Complex conditional,Extract Variable,6
+Complex conditional,Move Method,5
+Complex conditional,Rename Variable,4
+Complex conditional,Add Method Modifier,3
+Complex conditional,Inline Method,3
+Complex conditional,Change Method Access Modifier,2
+Complex conditional,Change Parameter Type,2
+Complex conditional,Merge Conditional,2
+Complex conditional,Split Conditional,2
+Complex conditional,Add Parameter,1
+Complex conditional,Change Class Access Modifier,1
+Complex conditional,Change Return Type,1
+Complex conditional,Extract And Move Method,1
+Complex conditional,Extract Class,1
+Complex conditional,Invert Condition,1
+Complex conditional,Move And Inline Method,1
+Complex conditional,Move And Rename Class,1
+Complex conditional,Move And Rename Method,1
+Complex conditional,Move Package,1
+Complex conditional,Parameterize Attribute,1
+Complex conditional,Remove Parameter,1
+Complex method,Change Return Type,16
+Complex method,Extract Method,16
+Complex method,Rename Variable,16
+Complex method,Rename Method,9
+Complex method,Extract Variable,8
+Complex method,Inline Variable,8
+Complex method,Move Method,7
+Complex method,Replace Conditional With Ternary,5
+Complex method,Change Parameter Type,4
+Complex method,Extract And Move Method,4
+Complex method,Inline Method,4
+Complex method,Merge Conditional,4
+Complex method,Rename Parameter,4
+Complex method,Split Conditional,3
+Complex method,Change Variable Type,2
+Complex method,Move And Rename Class,2
+Complex method,Move And Rename Method,2
+Complex method,Move Code,2
+Complex method,Parameterize Variable,2
+Complex method,Rename Class,2
+Complex method,Add Parameter,1
+Complex method,Add Variable Modifier,1
+Complex method,Change Method Access Modifier,1
+Complex method,Invert Condition,1
+Complex method,Parameterize Attribute,1
+Complex method,Try With Resources,1
+ConstantsInInterface,Rename Attribute,1
+ControlStatementBraces,Inline Method,2
+ControlStatementBraces,Change Parameter Type,1
+ControlStatementBraces,Extract Class,1
+ControlStatementBraces,Inline Variable,1
+ControlStatementBraces,Move Method,1
+ControlStatementBraces,Rename Parameter,1
+ControlStatementBraces,Replace Anonymous With Lambda,1
+CouplingBetweenObjects,Add Class Annotation,1
+CouplingBetweenObjects,Extract Class,1
+Cyclically-dependent modularization,Extract Method,1
+Cyclically-dependent modularization,Replace Conditional With Ternary,1
+CyclomaticComplexity,Extract Method,7
+CyclomaticComplexity,Change Parameter Type,5
+CyclomaticComplexity,Change Return Type,3
+CyclomaticComplexity,Add Parameter,2
+CyclomaticComplexity,Change Method Access Modifier,2
+CyclomaticComplexity,Move Method,2
+CyclomaticComplexity,Remove Method Annotation,2
+CyclomaticComplexity,Rename Parameter,2
+CyclomaticComplexity,Add Method Modifier,1
+CyclomaticComplexity,Change Class Access Modifier,1
+CyclomaticComplexity,Extract Class,1
+CyclomaticComplexity,Localize Parameter,1
+CyclomaticComplexity,Merge Parameter,1
+CyclomaticComplexity,Move And Rename Class,1
+CyclomaticComplexity,Move And Rename Method,1
+CyclomaticComplexity,Move Package,1
+DataClass,Add Class Annotation,1
+DataClass,Change Class Access Modifier,1
+DataClass,Change Type Declaration Kind,1
+DataClass,Move And Rename Class,1
+DataClass,Move Package,1
+Deficient encapsulation,Inline Variable,17
+Deficient encapsulation,Change Return Type,16
+Deficient encapsulation,Parameterize Variable,16
+Deficient encapsulation,Extract Variable,8
+Deficient encapsulation,Rename Class,6
+Deficient encapsulation,Rename Parameter,6
+Deficient encapsulation,Rename Method,4
+Deficient encapsulation,Change Variable Type,3
+Deficient encapsulation,Remove Parameter,3
+Deficient encapsulation,Rename Variable,3
+Deficient encapsulation,Add Method Modifier,2
+Deficient encapsulation,Add Parameter,2
+Deficient encapsulation,Move And Rename Class,2
+Deficient encapsulation,Move And Rename Method,2
+Deficient encapsulation,Add Method Annotation,1
+Deficient encapsulation,Change Attribute Access Modifier,1
+Deficient encapsulation,Change Attribute Type,1
+Deficient encapsulation,Move Method,1
+Deficient encapsulation,Rename Attribute,1
+Deficient encapsulation,Split Package,1
+Duplicated block,Extract Method,121
+Duplicated block,Rename Method,85
+Duplicated block,Change Return Type,76
+Duplicated block,Add Parameter,69
+Duplicated block,Add Method Annotation,57
+Duplicated block,Modify Method Annotation,43
+Duplicated block,Move Method,34
+Duplicated block,Rename Variable,32
+Duplicated block,Remove Parameter,31
+Duplicated block,Inline Method,28
+Duplicated block,Extract Variable,27
+Duplicated block,Remove Class Annotation,26
+Duplicated block,Reorder Parameter,26
+Duplicated block,Add Thrown Exception Type,25
+Duplicated block,Change Method Access Modifier,24
+Duplicated block,Extract And Move Method,24
+Duplicated block,Extract Class,22
+Duplicated block,Invert Condition,19
+Duplicated block,Remove Method Annotation,17
+Duplicated block,Change Class Access Modifier,16
+Duplicated block,Merge Variable,12
+Duplicated block,Modify Class Annotation,12
+Duplicated block,Parameterize Variable,11
+Duplicated block,Merge Conditional,9
+Duplicated block,Inline Variable,8
+Duplicated block,Rename Class,8
+Duplicated block,Change Parameter Type,7
+Duplicated block,Move And Rename Method,7
+Duplicated block,Move Code,7
+Duplicated block,Rename Parameter,7
+Duplicated block,Add Class Annotation,6
+Duplicated block,Change Variable Type,6
+Duplicated block,Move And Inline Method,6
+Duplicated block,Replace Conditional With Ternary,5
+Duplicated block,Move Class,4
+Duplicated block,Parameterize Test,4
+Duplicated block,Remove Thrown Exception Type,4
+Duplicated block,Replace Variable With Attribute,4
+Duplicated block,Assert Throws,2
+Duplicated block,Change Thrown Exception Type,2
+Duplicated block,Move And Rename Class,2
+Duplicated block,Remove Variable Annotation,2
+Duplicated block,Split Class,2
+Duplicated block,Change Attribute Type,1
+Duplicated block,Collapse Hierarchy,1
+Duplicated block,Extract Fixture,1
+Duplicated block,Move Package,1
+Duplicated block,Replace Anonymous With Lambda,1
+E501,Rename Method,168
+E501,Extract Method,157
+E501,Change Return Type,129
+E501,Rename Variable,126
+E501,Add Parameter,108
+E501,Extract Variable,103
+E501,Remove Parameter,71
+E501,Rename Parameter,48
+E501,Invert Condition,47
+E501,Replace Conditional With Ternary,41
+E501,Extract And Move Method,40
+E501,Add Method Annotation,32
+E501,Move Method,30
+E501,Inline Variable,28
+E501,Remove Method Annotation,26
+E501,Merge Conditional,25
+E501,Inline Method,23
+E501,Rename Class,23
+E501,Move And Rename Method,21
+E501,Split Conditional,19
+E501,Extract Attribute,17
+E501,Modify Method Annotation,11
+E501,Move Code,11
+E501,Change Variable Type,9
+E501,Change Method Access Modifier,8
+E501,Parameterize Variable,8
+E501,Extract Class,7
+E501,Move And Inline Method,7
+E501,Add Method Modifier,6
+E501,Remove Method Modifier,6
+E501,Replace Variable With Attribute,6
+E501,Merge Variable,4
+E501,Reorder Parameter,4
+E501,Try With Resources,4
+E501,Rename Attribute,3
+E501,Localize Parameter,2
+E501,Replace Attribute With Variable,2
+E501,Split Method,2
+E501,Add Class Annotation,1
+E501,Move And Rename Class,1
+E702,Extract Method,4
+E702,Rename Variable,4
+E721,Change Return Type,5
+E731,Extract And Move Method,1
+E741,Extract Method,2
+E741,Rename Variable,2
+ERA001,Extract Method,2
+ERA001,Add Parameter,1
+ERA001,Extract And Move Method,1
+ERA001,Extract Class,1
+ERA001,Move Method,1
+ERA001,Remove Parameter,1
+ERA001,Rename Method,1
+Empty catch block,Change Return Type,15
+Empty catch block,Extract Variable,8
+Empty catch block,Replace Conditional With Ternary,8
+Empty catch block,Inline Variable,7
+Empty catch block,Rename Method,7
+Empty catch block,Extract Method,5
+Empty catch block,Move Code,5
+Empty catch block,Remove Parameter,5
+Empty catch block,Rename Variable,4
+Empty catch block,Change Method Access Modifier,3
+Empty catch block,Modify Method Annotation,3
+Empty catch block,Remove Method Annotation,3
+Empty catch block,Invert Condition,2
+Empty catch block,Merge Conditional,2
+Empty catch block,Parameterize Variable,2
+Empty catch block,Rename Parameter,2
+Empty catch block,Replace Attribute With Variable,2
+Empty catch block,Add Parameter,1
+Empty catch block,Move And Rename Class,1
+Empty catch block,Move And Rename Method,1
+Empty catch block,Rename Class,1
+Empty catch block,Split Conditional,1
+Empty catch clause,Rename Variable,8
+Empty catch clause,Assert Throws,2
+Empty catch clause,Extract And Move Method,1
+Empty catch clause,Extract Method,1
+Empty catch clause,Extract Variable,1
+Empty catch clause,Replace Variable With Attribute,1
+EmptyCatchBlock,Add Parameter,1
+EmptyCatchBlock,Assert Throws,1
+EmptyCatchBlock,Extract And Move Method,1
+Excessive dependency,Inline Method,1
+ExcessiveParameterList,Inline Method,2
+ExcessiveParameterList,Rename Parameter,1
+F401,Move Method,3
+F401,Extract And Move Method,1
+F401,Extract Method,1
+F401,Rename Method,1
+F401,Replace Conditional With Ternary,1
+F405,Change Return Type,1
+F541,Extract Method,5
+F541,Rename Variable,2
+F541,Add Parameter,1
+F541,Change Method Access Modifier,1
+F541,Change Return Type,1
+F541,Extract And Move Method,1
+F541,Invert Condition,1
+F541,Modify Method Annotation,1
+F541,Rename Method,1
+F541,Rename Parameter,1
+F821,Add Parameter,3
+F821,Extract Variable,1
+F821,Merge Conditional,1
+F821,Move And Rename Class,1
+F841,Rename Variable,2
+F841,Change Return Type,1
+F841,Rename Method,1
+F841,Split Conditional,1
+Feature envy,Rename Variable,9
+Feature envy,Rename Parameter,8
+Feature envy,Change Variable Type,6
+Feature envy,Add Method Modifier,5
+Feature envy,Move Method,5
+Feature envy,Add Parameter,4
+Feature envy,Extract Method,3
+Feature envy,Extract Variable,3
+Feature envy,Change Return Type,2
+Feature envy,Rename Class,2
+Feature envy,Rename Method,2
+Feature envy,Inline Variable,1
+Feature envy,Replace Conditional With Ternary,1
+Global state,Rename Attribute,1
+Global state,Rename Parameter,1
+GodClass,Extract Class,1
+GuardLogStatement,Add Parameter,6
+GuardLogStatement,Extract Method,5
+GuardLogStatement,Extract Class,3
+GuardLogStatement,Add Class Annotation,2
+GuardLogStatement,Add Method Modifier,2
+GuardLogStatement,Change Return Type,2
+GuardLogStatement,Collapse Hierarchy,2
+GuardLogStatement,Inline Method,2
+GuardLogStatement,Move Method,2
+GuardLogStatement,Remove Method Annotation,2
+GuardLogStatement,Change Method Access Modifier,1
+GuardLogStatement,Change Variable Type,1
+GuardLogStatement,Merge Variable,1
+GuardLogStatement,Move And Rename Method,1
+GuardLogStatement,Remove Parameter,1
+Hard-wired dependency,Change Return Type,1
+Hard-wired dependency,Change Variable Type,1
+Insufficient modularization,Inline Variable,2
+Insufficient modularization,Change Return Type,1
+Insufficient modularization,Remove Method Annotation,1
+Insufficient modularization,Rename Parameter,1
+Insufficient modularization,Rename Variable,1
+LiteralsFirstInComparisons,Extract Method,3
+LiteralsFirstInComparisons,Move Method,2
+LiteralsFirstInComparisons,Extract Variable,1
+LiteralsFirstInComparisons,Merge Variable,1
+LiteralsFirstInComparisons,Modify Method Annotation,1
+LiteralsFirstInComparisons,Remove Thrown Exception Type,1
+LocalVariableNamingConventions,Rename Variable,1
+LocalVariableNamingConventions,Replace Variable With Attribute,1
+Long identifier,Rename Method,190
+Long identifier,Move Method,62
+Long identifier,Add Method Modifier,56
+Long identifier,Add Parameter,43
+Long identifier,Move And Rename Method,34
+Long identifier,Rename Class,31
+Long identifier,Rename Variable,27
+Long identifier,Add Method Annotation,25
+Long identifier,Remove Method Modifier,25
+Long identifier,Extract Class,24
+Long identifier,Extract Method,13
+Long identifier,Extract Variable,13
+Long identifier,Inline Variable,11
+Long identifier,Remove Parameter,10
+Long identifier,Change Variable Type,9
+Long identifier,Parameterize Variable,9
+Long identifier,Change Return Type,6
+Long identifier,Inline Method,4
+Long identifier,Move Class,3
+Long identifier,Remove Method Annotation,3
+Long identifier,Rename Parameter,2
+Long identifier,Replace Variable With Attribute,2
+Long identifier,Add Class Annotation,1
+Long identifier,Localize Parameter,1
+Long identifier,Merge Conditional,1
+Long identifier,Move And Inline Method,1
+Long identifier,Replace Attribute With Variable,1
+Long identifier,Replace Conditional With Ternary,1
+Long identifier,Split Method,1
+Long lambda function,Add Parameter,1
+Long lambda function,Inline Variable,1
+Long lambda function,Rename Method,1
+Long lambda function,Rename Parameter,1
+Long message chain,Rename Method,10
+Long message chain,Add Method Modifier,7
+Long message chain,Move Method,7
+Long message chain,Add Parameter,5
+Long message chain,Add Method Annotation,3
+Long method,Extract Method,10
+Long method,Rename Variable,8
+Long method,Extract Variable,7
+Long method,Inline Variable,5
+Long method,Change Return Type,3
+Long method,Remove Parameter,3
+Long method,Move And Rename Class,2
+Long method,Rename Parameter,2
+Long method,Replace Conditional With Ternary,2
+Long method,Change Variable Type,1
+Long method,Extract And Move Method,1
+Long method,Invert Condition,1
+Long method,Merge Conditional,1
+Long method,Parameterize Variable,1
+Long method,Split Conditional,1
+Long parameter list,Inline Method,13
+Long parameter list,Remove Parameter,8
+Long parameter list,Change Return Type,5
+Long parameter list,Collapse Hierarchy,3
+Long parameter list,Move And Rename Class,3
+Long parameter list,Move Method,3
+Long parameter list,Rename Variable,3
+Long parameter list,Add Method Modifier,2
+Long parameter list,Change Variable Type,2
+Long parameter list,Rename Parameter,2
+Long parameter list,Reorder Parameter,2
+Long parameter list,Change Parameter Type,1
+Long parameter list,Change Type Declaration Kind,1
+Long parameter list,Extract Variable,1
+Long parameter list,Inline Variable,1
+Long parameter list,Invert Condition,1
+Long parameter list,Localize Parameter,1
+Long parameter list,Parameterize Variable,1
+Long parameter list,Rename Attribute,1
+Long statement,Rename Method,147
+Long statement,Change Return Type,89
+Long statement,Rename Variable,87
+Long statement,Extract Method,77
+Long statement,Extract Variable,64
+Long statement,Move Method,44
+Long statement,Inline Variable,37
+Long statement,Rename Class,34
+Long statement,Remove Parameter,30
+Long statement,Add Parameter,27
+Long statement,Rename Parameter,23
+Long statement,Add Method Modifier,20
+Long statement,Parameterize Variable,20
+Long statement,Inline Method,17
+Long statement,Move And Rename Class,16
+Long statement,Change Variable Type,15
+Long statement,Extract Class,15
+Long statement,Replace Variable With Attribute,15
+Long statement,Change Method Access Modifier,14
+Long statement,Add Method Annotation,13
+Long statement,Extract And Move Method,13
+Long statement,Move And Rename Method,10
+Long statement,Remove Method Modifier,10
+Long statement,Replace Attribute With Variable,10
+Long statement,Invert Condition,8
+Long statement,Move And Inline Method,7
+Long statement,Move Code,7
+Long statement,Remove Method Annotation,7
+Long statement,Replace Conditional With Ternary,7
+Long statement,Change Parameter Type,6
+Long statement,Localize Parameter,4
+Long statement,Merge Conditional,4
+Long statement,Merge Variable,4
+Long statement,Modify Method Annotation,3
+Long statement,Split Conditional,3
+Long statement,Add Class Annotation,2
+Long statement,Add Thrown Exception Type,2
+Long statement,Assert Throws,2
+Long statement,Try With Resources,2
+Long statement,Extract Attribute,1
+Long statement,Move Attribute,1
+Long statement,Move Class,1
+Long statement,Push Down Method,1
+Long statement,Remove Thrown Exception Type,1
+Long statement,Reorder Parameter,1
+Long statement,Split Method,1
+LooseCoupling,Modify Class Annotation,2
+LooseCoupling,Move And Rename Method,2
+LooseCoupling,Remove Class Annotation,2
+LooseCoupling,Add Method Annotation,1
+LooseCoupling,Add Parameter,1
+LooseCoupling,Change Return Type,1
+LooseCoupling,Move And Inline Method,1
+Magic number,Rename Method,130
+Magic number,Add Method Modifier,75
+Magic number,Move Method,74
+Magic number,Extract Variable,66
+Magic number,Rename Variable,66
+Magic number,Extract Attribute,63
+Magic number,Invert Condition,51
+Magic number,Add Parameter,49
+Magic number,Extract Method,47
+Magic number,Remove Parameter,39
+Magic number,Change Return Type,36
+Magic number,Change Variable Type,26
+Magic number,Inline Variable,24
+Magic number,Inline Method,19
+Magic number,Replace Variable With Attribute,19
+Magic number,Move And Rename Method,18
+Magic number,Parameterize Variable,18
+Magic number,Rename Class,18
+Magic number,Reorder Parameter,17
+Magic number,Merge Conditional,15
+Magic number,Change Parameter Type,13
+Magic number,Move And Rename Class,12
+Magic number,Add Method Annotation,10
+Magic number,Extract Class,7
+Magic number,Extract And Move Method,6
+Magic number,Rename Parameter,6
+Magic number,Change Method Access Modifier,3
+Magic number,Modify Class Annotation,3
+Magic number,Move And Inline Method,3
+Magic number,Remove Class Annotation,3
+Magic number,Try With Resources,3
+Magic number,Parameterize Attribute,2
+Magic number,Remove Method Modifier,2
+Magic number,Add Class Annotation,1
+Magic number,Assert Throws,1
+Magic number,Change Attribute Type,1
+Magic number,Extract Subclass,1
+Magic number,Merge Variable,1
+Magic number,Modify Method Annotation,1
+Magic number,Move Class,1
+Magic number,Replace Conditional With Ternary,1
+MethodNamingConventions,Rename Method,32
+MethodNamingConventions,Remove Thrown Exception Type,6
+MethodNamingConventions,Add Thrown Exception Type,4
+MethodNamingConventions,Extract Class,4
+MethodNamingConventions,Inline Method,3
+MethodNamingConventions,Change Class Access Modifier,2
+MethodNamingConventions,Change Method Access Modifier,2
+MethodNamingConventions,Add Method Modifier,1
+MethodNamingConventions,Change Thrown Exception Type,1
+MethodNamingConventions,Extract Method,1
+MethodNamingConventions,Modify Method Annotation,1
+MethodNamingConventions,Move Method,1
+MethodNamingConventions,Rename Parameter,1
+Missing default,Extract Method,1
+Multifaceted abstraction,Add Method Modifier,20
+Multifaceted abstraction,Move Method,17
+Multifaceted abstraction,Add Parameter,13
+Multifaceted abstraction,Move And Rename Method,6
+Multifaceted abstraction,Rename Class,5
+Multifaceted abstraction,Add Method Annotation,4
+Multifaceted abstraction,Change Return Type,4
+Multifaceted abstraction,Rename Method,4
+Multifaceted abstraction,Change Variable Type,3
+Multifaceted abstraction,Inline Variable,3
+Multifaceted abstraction,Remove Parameter,3
+Multifaceted abstraction,Extract Method,2
+Multifaceted abstraction,Move Class,2
+Multifaceted abstraction,Parameterize Variable,2
+Multifaceted abstraction,Remove Method Annotation,2
+Multifaceted abstraction,Change Method Access Modifier,1
+Multifaceted abstraction,Extract Variable,1
+Multifaceted abstraction,Rename Variable,1
+Multifaceted abstraction,Replace Variable With Attribute,1
+Multifaceted abstraction,Split Attribute,1
+Multifaceted abstraction,Split Parameter,1
+NPathComplexity,Extract Method,1
+NPathComplexity,Move Method,1
+NoPackage,Change Class Access Modifier,2
+NoPackage,Move And Rename Class,2
+NoPackage,Move Package,2
+NonExhaustiveSwitch,Inline Method,1
+OneDeclarationPerLine,Add Attribute Annotation,2
+PLC0207,Extract Variable,1
+PLC0207,Inline Variable,1
+PLC0415,Rename Method,21
+PLC0415,Add Method Annotation,12
+PLC0415,Extract Method,12
+PLC0415,Add Parameter,9
+PLC0415,Change Return Type,9
+PLC0415,Remove Parameter,8
+PLC0415,Remove Method Annotation,7
+PLC0415,Move And Rename Method,5
+PLC0415,Move Method,5
+PLC0415,Add Method Modifier,4
+PLC0415,Inline Method,4
+PLC0415,Extract And Move Method,2
+PLC0415,Modify Method Annotation,2
+PLC0415,Replace Conditional With Ternary,2
+PLC0415,Add Class Annotation,1
+PLC0415,Change Method Access Modifier,1
+PLC0415,Merge Conditional,1
+PLC0415,Move And Rename Class,1
+PLC0415,Parameterize Variable,1
+PLC0415,Rename Parameter,1
+PLC0415,Split Conditional,1
+PLR0911,Change Return Type,5
+PLR0911,Add Parameter,3
+PLR0911,Extract Method,1
+PLR0911,Modify Method Annotation,1
+PLR0911,Remove Parameter,1
+PLR0912,Change Return Type,13
+PLR0912,Extract Method,9
+PLR0912,Add Parameter,7
+PLR0912,Remove Parameter,5
+PLR0912,Inline Method,3
+PLR0912,Invert Condition,3
+PLR0912,Replace Conditional With Ternary,3
+PLR0912,Add Method Annotation,2
+PLR0912,Move And Rename Class,2
+PLR0912,Remove Method Annotation,2
+PLR0912,Extract And Move Method,1
+PLR0912,Merge Conditional,1
+PLR0912,Remove Method Modifier,1
+PLR0912,Rename Method,1
+PLR0912,Rename Parameter,1
+PLR0913,Add Parameter,6
+PLR0913,Remove Parameter,6
+PLR0913,Rename Method,5
+PLR0913,Change Return Type,3
+PLR0913,Move And Rename Class,3
+PLR0913,Rename Parameter,3
+PLR0913,Move Method,2
+PLR0913,Change Method Access Modifier,1
+PLR0913,Inline Method,1
+PLR0913,Invert Condition,1
+PLR0915,Extract Method,8
+PLR0915,Add Parameter,4
+PLR0915,Inline Method,2
+PLR0915,Move And Rename Class,2
+PLR0915,Rename Method,2
+PLR0915,Add Method Annotation,1
+PLR0915,Change Return Type,1
+PLR0915,Extract And Move Method,1
+PLR0915,Invert Condition,1
+PLR0915,Remove Method Annotation,1
+PLR0915,Rename Parameter,1
+PLR0915,Replace Conditional With Ternary,1
+PLR1714,Change Return Type,1
+PLR1714,Split Conditional,1
+PLR2004,Extract Attribute,32
+PLR2004,Rename Variable,17
+PLR2004,Add Parameter,12
+PLR2004,Change Return Type,12
+PLR2004,Extract Variable,7
+PLR2004,Rename Method,7
+PLR2004,Extract Method,6
+PLR2004,Remove Parameter,6
+PLR2004,Invert Condition,4
+PLR2004,Move And Rename Method,4
+PLR2004,Try With Resources,4
+PLR2004,Add Method Modifier,3
+PLR2004,Merge Conditional,3
+PLR2004,Add Method Annotation,2
+PLR2004,Extract And Move Method,2
+PLR2004,Move And Inline Method,2
+PLR2004,Move And Rename Class,1
+PLR2004,Remove Method Annotation,1
+PLR2004,Replace Conditional With Ternary,1
+PLW0108,Localize Parameter,1
+PLW0602,Change Method Access Modifier,1
+PLW0602,Change Return Type,1
+PLW0602,Rename Method,1
+PLW0603,Change Method Access Modifier,4
+PLW0603,Rename Method,4
+PLW0603,Change Return Type,1
+PLW1510,Extract And Move Method,2
+PLW1510,Rename Variable,1
+RET504,Inline Method,4
+RET504,Inline Variable,4
+RET504,Change Return Type,3
+RET504,Add Parameter,1
+RET505,Change Return Type,5
+RET505,Add Method Modifier,1
+RET505,Change Method Access Modifier,1
+RET505,Extract And Move Method,1
+RET505,Extract Method,1
+RET505,Inline Method,1
+RET505,Invert Condition,1
+RET505,Move And Rename Method,1
+RET505,Move Method,1
+RET505,Remove Parameter,1
+ReturnEmptyCollectionRatherThanNull,Add Method Modifier,2
+ReturnEmptyCollectionRatherThanNull,Add Parameter,2
+ReturnEmptyCollectionRatherThanNull,Change Method Access Modifier,2
+ReturnEmptyCollectionRatherThanNull,Change Return Type,2
+ReturnEmptyCollectionRatherThanNull,Extract Class,2
+ReturnEmptyCollectionRatherThanNull,Move And Rename Method,2
+SIM102,Extract Method,3
+SIM102,Merge Conditional,3
+SIM102,Rename Variable,2
+SIM102,Extract Variable,1
+SIM102,Split Conditional,1
+SIM103,Change Return Type,2
+SIM103,Add Parameter,1
+SIM103,Merge Conditional,1
+SIM103,Split Conditional,1
+SIM108,Move And Rename Class,2
+SIM108,Extract Variable,1
+SIM110,Rename Variable,1
+SIM114,Change Return Type,1
+SIM117,Add Method Annotation,4
+SIM117,Rename Class,2
+SIM117,Add Parameter,1
+SIM117,Rename Method,1
+SIM300,Change Return Type,1
+SIM300,Extract Variable,1
+SIM300,Move And Rename Class,1
+SimplifyBooleanReturns,Move Method,1
+SingularField,Modify Class Annotation,2
+SingularField,Remove Class Annotation,1
+TooManyMethods,Extract Class,1
+Unnecessary abstraction,Move And Rename Class,6
+Unnecessary abstraction,Move Package,5
+Unnecessary abstraction,Extract Method,4
+Unnecessary abstraction,Move Method,4
+Unnecessary abstraction,Remove Class Annotation,4
+Unnecessary abstraction,Change Class Access Modifier,3
+Unnecessary abstraction,Replace Attribute With Variable,3
+Unnecessary abstraction,Extract And Move Method,2
+Unnecessary abstraction,Merge Package,2
+Unnecessary abstraction,Move Attribute,2
+Unnecessary abstraction,Move Class,2
+Unnecessary abstraction,Split Class,2
+Unnecessary abstraction,Add Attribute Modifier,1
+Unnecessary abstraction,Add Parameter,1
+Unnecessary abstraction,Change Attribute Access Modifier,1
+Unnecessary abstraction,Change Attribute Type,1
+Unnecessary abstraction,Change Return Type,1
+Unnecessary abstraction,Change Type Declaration Kind,1
+Unnecessary abstraction,Remove Method Annotation,1
+Unnecessary abstraction,Remove Parameter,1
+UnnecessaryAnnotationValueElement,Change Parameter Type,3
+UnnecessaryAnnotationValueElement,Modify Parameter Annotation,3
+UnnecessaryModifier,Extract And Move Method,1
+UnnecessaryModifier,Extract Method,1
+UnusedFormalParameter,Remove Parameter,1
+UnusedFormalParameter,Rename Parameter,1
+UnusedLocalVariable,Extract Method,3
+UnusedPrivateMethod,Inline Method,7
+UnusedPrivateMethod,Rename Method,1
+UnusedReturnValue,Extract Variable,1
+Unutilized abstraction,Move And Rename Class,6
+Unutilized abstraction,Move Method,6
+Unutilized abstraction,Move Package,5
+Unutilized abstraction,Extract Method,4
+Unutilized abstraction,Merge Package,4
+Unutilized abstraction,Remove Class Annotation,4
+Unutilized abstraction,Split Class,4
+Unutilized abstraction,Change Class Access Modifier,3
+Unutilized abstraction,Move Attribute,3
+Unutilized abstraction,Replace Attribute With Variable,3
+Unutilized abstraction,Extract And Move Method,2
+Unutilized abstraction,Move Class,2
+Unutilized abstraction,Add Method Modifier,1
+Unutilized abstraction,Add Parameter,1
+Unutilized abstraction,Assert Throws,1
+Unutilized abstraction,Change Attribute Access Modifier,1
+Unutilized abstraction,Change Parameter Type,1
+Unutilized abstraction,Change Return Type,1
+Unutilized abstraction,Extract Variable,1
+Unutilized abstraction,Modify Method Annotation,1
+Unutilized abstraction,Rename Class,1
+Unutilized abstraction,Rename Parameter,1
+Unutilized abstraction,Split Package,1
+UseLocaleWithCaseConversions,Extract Variable,6
+UseLocaleWithCaseConversions,Extract Method,4
+UseLocaleWithCaseConversions,Localize Parameter,2
+UseLocaleWithCaseConversions,Remove Parameter Annotation,2
+UseLocaleWithCaseConversions,Add Parameter Annotation,1
+UseLocaleWithCaseConversions,Inline Method,1
+UseLocaleWithCaseConversions,Merge Conditional,1
+UselessParentheses,Extract Attribute,3
+VariableCanBeInlined,Change Method Access Modifier,1
+VariableCanBeInlined,Extract Class,1
+VariableCanBeInlined,Extract Method,1
+VariableCanBeInlined,Move Method,1
+VariableCanBeInlined,Remove Method Annotation,1
+W191,Replace Conditional With Ternary,24
+W191,Inline Variable,7
+W191,Extract Variable,3
+W191,Replace Variable With Attribute,2
+W291,Extract And Move Method,5
+W291,Extract Method,2
+W291,Extract Variable,2
+W291,Rename Class,2
+W291,Rename Method,2
+W291,Rename Parameter,2
+W291,Rename Variable,2
+W291,Replace Conditional With Ternary,2
+W291,Split Conditional,2
+W291,Add Parameter,1
+W291,Move Method,1
+Wide hierarchy,Inline Variable,1
+Wide hierarchy,Rename Parameter,1
+Wide hierarchy,Rename Variable,1

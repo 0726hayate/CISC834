@@ -1,0 +1,141 @@
+description,value
+% of merged pull requests a person reviewed,52.93790030632136
+"% of merged pull requests a person reviewed, lower 95% CI",50.39564373083203
+"% of merged pull requests a person reviewed, upper 95% CI",55.48015688181069
+% of merged pull requests where a person requested changes,8.298524087997771
+"% of merged pull requests where a person requested changes, lower 95% CI",7.15443942068327
+"% of merged pull requests where a person requested changes, upper 95% CI",9.442608755312273
+% of merged pull requests Copilot's reviewer reviewed,36.925647451963236
+"% of merged pull requests Copilot's reviewer reviewed, lower 95% CI",33.94943185099099
+"% of merged pull requests Copilot's reviewer reviewed, upper 95% CI",39.90186305293549
+% of problems remaining after their writing session with a review comment on their line,0.46953966837003663
+Merged pull requests with an inline comment,1536.0
+% of placed problems in pull requests with an inline comment that had a review comment,1.0460382085812716
+"% of placed problems in pull requests with an inline comment that had a review comment, lower 95% CI",0.8240622810689175
+"% of placed problems in pull requests with an inline comment that had a review comment, upper 95% CI",1.2680141360936255
+% of those placed problems with a comment from Copilot's reviewer,0.552771688067648
+% of those placed problems with a comment from a person,0.4008769182586909
+% of problems remaining after their writing session on lines in the diff,93.00958676697128
+% of problems on lines in the diff with a review comment,0.5330524690861728
+% of the problems Copilot's reviewer commented on that are lint findings outside style rules,42.77620396600567
+% of placed problems that are lint findings outside style rules,11.119636705292828
+% of placed problems that are duplicated blocks,10.923896022549327
+% of the problems Copilot's reviewer commented on that are duplicated blocks,4.53257790368272
+% of the problems a person commented on that are duplicated blocks,4.6875
+Problems with a person's comment that also had a comment from Copilot's reviewer,19
+Problems with a person's comment,256
+% of problems with a person's review comment removed before the merge,66.01307189542483
+% of problems with an @copilot instruction removed before the merge,85.71428571428571
+% of problems without a comment removed before the merge,15.40226610963413
+RR of removal for a person's comment within the pull request,1.7159735571716452
+"RR of removal for a person's comment within the pull request, lower 95% CI",1.2625519339194753
+"RR of removal for a person's comment within the pull request, upper 95% CI",2.332232971812241
+RR of removal for an @copilot instruction within the pull request,1.6309500606824276
+"RR of removal for an @copilot instruction within the pull request, lower 95% CI",1.2967258423617536
+"RR of removal for an @copilot instruction within the pull request, upper 95% CI",2.0513188012011123
+RR of removal for a person's comment posted before the removal,1.6655087142927332
+"RR of removal for a person's comment posted before the removal, lower 95% CI",1.2291680716816806
+"RR of removal for a person's comment posted before the removal, upper 95% CI",2.2567453070839267
+RR of removal for an @copilot instruction posted before the removal,1.626924517061476
+"RR of removal for an @copilot instruction posted before the removal, lower 95% CI",1.3193970264155017
+"RR of removal for an @copilot instruction posted before the removal, upper 95% CI",2.006131082019102
+% of problems with only a comment from Copilot's reviewer removed before the merge,37.72455089820359
+RR of removal for only a comment from Copilot's reviewer,3.888473361157077
+"RR of removal for only a comment from Copilot's reviewer, lower 95% CI",2.583549687956227
+"RR of removal for only a comment from Copilot's reviewer, upper 95% CI",5.8525002057883375
+% of problems without a comment removed in pull requests where Copilot's reviewer commented,7.54163807622731
+% of problems without a comment removed in pull requests where a person commented,31.76470588235294
+% of problems with a person's comment removed when the agent replied on the line,80.87431693989072
+% of problems with a person's comment removed when the agent did not reply,50.68493150684932
+Problems removed by agent sessions started by a comment,6328
+% of those not flagged on their line before the removal,97.36093552465233
+% of those in pull requests without an inline comment,32.52212389380531
+RR of removal for an @copilot instruction in the pull request,1.8067701009335089
+"RR of removal for an @copilot instruction in the pull request, lower 95% CI",1.3528303326029107
+"RR of removal for an @copilot instruction in the pull request, upper 95% CI",2.4130285365101063
+RR of removal for a request for changes,1.4307696270429562
+"RR of removal for a request for changes, lower 95% CI",1.051684758583974
+"RR of removal for a request for changes, upper 95% CI",1.946497473658296
+RR of removal for a substantive review,1.5768257439057691
+"RR of removal for a substantive review, lower 95% CI",1.1339988265554684
+"RR of removal for a substantive review, upper 95% CI",2.1925767191456296
+RR of removal for an approval without substantive comments,1.1893637194452538
+"RR of removal for an approval without substantive comments, lower 95% CI",0.7795251614659822
+"RR of removal for an approval without substantive comments, upper 95% CI",1.8146765839762822
+RR of removal for a review by Copilot's reviewer,0.9831889963450998
+"RR of removal for a review by Copilot's reviewer, lower 95% CI",0.7606269358955183
+"RR of removal for a review by Copilot's reviewer, upper 95% CI",1.2708734820125642
+RR of removal for failing tests or builds,1.5503680676407272
+"RR of removal for failing tests or builds, lower 95% CI",1.1944038515866406
+"RR of removal for failing tests or builds, upper 95% CI",2.012419117677038
+RR of the removal rate per commit after the first substantive review,0.5438726308316176
+"RR of the removal rate per commit after the first substantive review, lower 95% CI",0.2559780519674954
+"RR of the removal rate per commit after the first substantive review, upper 95% CI",1.1555578155789152
+% of merged pull requests where a lint or quality check ran,28.460038986354775
+% of those where it failed,26.125244618395303
+Introduced problems whose lines check annotations flagged,87
+% of introduced problems whose lines check annotations flagged,0.057956725644851846
+Pull requests of the problems check annotations flagged,26
+% of introduced problems present when a linter check of their language failed,1.9059102536772545
+"% of introduced problems present when a linter check of their language failed, lower 95% CI",0.8830855588147436
+"% of introduced problems present when a linter check of their language failed, upper 95% CI",2.9287349485397653
+% of introduced problems present when any lint or quality check failed,5.146823704966958
+"% of introduced problems present when any lint or quality check failed, lower 95% CI",3.671801367870002
+"% of introduced problems present when any lint or quality check failed, upper 95% CI",6.621846042063914
+% of introduced problems the repositories' own linters flagged,3.2922084843316988
+"% of introduced problems the repositories' own linters flagged, lower 95% CI",2.133258521737227
+"% of introduced problems the repositories' own linters flagged, upper 95% CI",4.45115844692617
+% of introduced problems the repositories' own linters flagged where a CI lint step ran the linter,8.059364502450576
+% of lint findings not flagged by a configuration that are E501,46.55179504050665
+% of lint findings not flagged by a configuration that are PLR2004,10.235637619772175
+% of lint findings not flagged by a configuration that are W293,8.944359912818193
+% of lint findings not flagged by a configuration that are PLC0415,7.250071966114241
+% of Python lint findings removed when a Python linter check failed,34.07917383820998
+% of Python lint findings removed without a Python linter check,13.829706573659866
+RR of removal for a failed Python linter check,2.4099664939728394
+"RR of removal for a failed Python linter check, lower 95% CI",1.1608268159051751
+"RR of removal for a failed Python linter check, upper 95% CI",5.003277338612218
+RR of removal for a passed Python linter check,0.9693453354023635
+"RR of removal for a passed Python linter check, lower 95% CI",0.4877586001237963
+"RR of removal for a passed Python linter check, upper 95% CI",1.92642503695032
+Problems flagged by the repository's rules in pull requests where the check failed,64
+Repositories of those problems,12
+% of those problems removed,81.25
+Lowest % removed of the problems outside those rules,11.288579320283414
+Highest % removed of the problems outside those rules,16.465372267237424
+% of merged pull requests whose lint check failed that still failed it at the merge,23.970037453183522
+"% of merged pull requests whose lint check failed that still failed it at the merge, lower 95% CI",17.84946050567787
+"% of merged pull requests whose lint check failed that still failed it at the merge, upper 95% CI",30.09061440068917
+Problems removed by agent sessions started by a failing check,2
+Design and complexity smells flagged by a comment or annotation on their line,30
+% of design and complexity smells flagged by a comment or annotation on their line,0.34851301115241634
+Design and complexity smells a person flagged,22
+Design and complexity smells CI annotations flagged,7
+Design and complexity smells Copilot's reviewer flagged,0
+Design and complexity smells a person flagged that were removed before the merge,14
+% of design and complexity smells without a person's comment removed after the writing session,8.970059880239521
+Duplicated blocks flagged by a comment or annotation on their line,35
+Duplicated blocks,15888
+% of design and complexity smells existing rules at default thresholds would flag,9.758364312267657
+"% of design and complexity smells existing rules at default thresholds would flag, lower 95% CI",8.266783550140397
+"% of design and complexity smells existing rules at default thresholds would flag, upper 95% CI",11.249945074394917
+% of design and complexity smells in repositories with their own linter configuration,43.83131970260223
+% of design and complexity smells in repositories that enabled a rule covering that kind,2.6719330855018586
+"% of design and complexity smells in repositories that enabled a rule covering that kind, lower 95% CI",1.2338004244793697
+"% of design and complexity smells in repositories that enabled a rule covering that kind, upper 95% CI",4.110065746524348
+Design and complexity smells the repositories' enabled rules flagged,18.0
+% of design and complexity smells the repositories' enabled rules flagged,0.2091078066914498
+implications: % of merged Python pull requests with a finding of Ruff's default rules after fixes,14.504347826086954
+"implications: % of merged Python pull requests with a finding of Ruff's default rules after fixes, lower 95% CI",12.786523333650813
+"implications: % of merged Python pull requests with a finding of Ruff's default rules after fixes, upper 95% CI",16.2221723185231
+implications: % of merged Python pull requests with a finding of any measured rule after fixes,81.32173913043478
+implications: highest % of merged Java pull requests affected by one PMD quickstart rule,12.70949720670391
+implications: % of Python complex methods the study's rules flagged,30.22113022113022
+implications: % of Python long methods the study's rules flagged,32.4468085106383
+implications: % of Python complex conditionals the study's rules flagged,29.078014184397162
+implications: % of Java complex methods PMD's rules flagged,9.615384615384617
+implications: % of Java complex conditionals PMD's rules flagged,4.060913705583756
+implications: Python multifaceted abstraction smells,1890
+implications: Python deficient encapsulation smells,1808
+implications: Python feature envy smells,929
+implications: Python insufficient modularization smells,174

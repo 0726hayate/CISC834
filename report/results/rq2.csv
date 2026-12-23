@@ -1,0 +1,85 @@
+description,value
+Problems agents introduced in merged pull requests,150112
+Merged pull requests with an introduced problem,3591
+% of introduced problems that remained at the merge,83.41571626518865
+% of introduced problems removed by the writing session,5.226097846940951
+% of introduced problems removed by later commits,11.35818588787039
+Design and complexity smells,8608
+% of design and complexity smells that remained at the merge,88.39451672862454
+% of design and complexity smells removed by the writing session,2.7416356877323422
+% of the other smells that remained at the merge,88.94512255631636
+% of lint findings that remained at the merge,81.32418816711197
+% of duplicated blocks that remained at the merge,73.08660624370594
+% of cyclically-dependent modularizations that remained at the merge,78.57142857142857
+% of multifaceted abstractions that remained at the merge,91.86046511627907
+Problems introduced by later agent sessions,39458
+% of introduced problems from later agent sessions,26.28570667235131
+"% of introduced problems from later agent sessions, lower 95% CI",21.673015462328692
+"% of introduced problems from later agent sessions, upper 95% CI",30.898397882373928
+% of merged pull requests with a problem from a later session,27.56892230576441
+Problems introduced by sessions started by a developer's comment,27282
+% of later-session problems that remained at the merge,82.79943230777029
+% of first-session problems that remained at the merge,83.63547634970267
+% removed by later sessions after an earlier session wrote them (all problems),5.650447665742912
+% written by later sessions that remained at the merge (all problems),21.76441590279258
+Later-session problems left per earlier problem removed (all problems),3.851803819853808
+% removed by later sessions after an earlier session wrote them (design and complexity smells),4.286710037174721
+% written by later sessions that remained at the merge (design and complexity smells),20.690055762081787
+Later-session problems left per earlier problem removed (design and complexity smells),4.826558265582657
+% removed by later sessions after an earlier session wrote them (Multifaceted abstraction),3.171247357293869
+% written by later sessions that remained at the merge (Multifaceted abstraction),21.353065539112052
+Later-session problems left per earlier problem removed (Multifaceted abstraction),6.733333333333333
+% removed by later sessions after an earlier session wrote them (Feature envy),2.54841997961264
+% written by later sessions that remained at the merge (Feature envy),15.698267074413863
+Later-session problems left per earlier problem removed (Feature envy),6.16
+% of later-session problems that are duplicated blocks,15.076790511429875
+% of first-session problems that are duplicated blocks,8.982052162596924
+implications: % of duplicated blocks from later sessions,37.44335347432024
+"implications: % of duplicated blocks from later sessions, lower 95% CI",28.250076270807156
+"implications: % of duplicated blocks from later sessions, upper 95% CI",46.636630677833324
+Removals after the writing session,17050
+% of removals after the writing session by developers' commits,44.0
+"% of removals after the writing session by developers' commits, lower 95% CI",36.25345117968516
+"% of removals after the writing session by developers' commits, upper 95% CI",51.74654882031484
+% of removals after the writing session by sessions started by a developer's comment,37.11436950146628
+"% of removals after the writing session by sessions started by a developer's comment, lower 95% CI",29.870253919282685
+"% of removals after the writing session by sessions started by a developer's comment, upper 95% CI",44.35848508364987
+% of design and complexity smell removals after the writing session by developers,45.74049803407602
+% of design and complexity smell removals after the writing session by comment-started sessions,35.38663171690695
+% of removals after the writing session by other agent sessions,12.621700879765395
+% of removals after the writing session by merge commits,6.252199413489736
+% of removals after the writing session by developers or comment-started sessions,81.11436950146627
+% of removals whose commit changed the problem's code,68.94120609341559
+% of removals whose commit deleted the problem's file,14.2431491040329
+% of removals whose commit changed only whitespace or layout,4.77989004993915
+% of smell removals that deleted the file,22.946898421304418
+"% of smell removals that deleted the file, lower 95% CI",14.213984550430208
+"% of smell removals that deleted the file, upper 95% CI",31.679812292178628
+% of duplicated block removals that deleted the file,6.904122956818737
+"% of duplicated block removals that deleted the file, lower 95% CI",2.494059076627724
+"% of duplicated block removals that deleted the file, upper 95% CI",11.314186837009748
+% of multifaceted abstraction removals that deleted the file,39.86486486486486
+"% of multifaceted abstraction removals that deleted the file, lower 95% CI",25.509073908872182
+"% of multifaceted abstraction removals that deleted the file, upper 95% CI",54.220655820857544
+% of developers' removals that deleted the file,24.966675553185816
+Lowest % of removals that deleted the file for agent sessions after the writing session,9.990706319702603
+Highest % of removals that deleted the file for agent sessions after the writing session,14.83881163084703
+% of removals with a refactoring on the problem's lines or enclosing unit,19.256878891343643
+"% of removals with a refactoring on the problem's lines or enclosing unit, lower 95% CI",14.809350904554252
+"% of removals with a refactoring on the problem's lines or enclosing unit, upper 95% CI",23.70440687813303
+% of removals with a refactoring anywhere in the problem's file,29.154448684474794
+Lowest % of removals with a refactoring for agent sessions after the writing session,23.640960809102403
+Highest % of removals with a refactoring for agent sessions after the writing session,26.068773234200744
+% of the writing session's removals with a refactoring,16.634799235181642
+% of developers' removals with a refactoring,19.088243135163957
+% of smell removals with a refactoring under Shetty and Sharma's rule,32.120566296239915
+"% of smell removals with a refactoring under Shetty and Sharma's rule, lower 95% CI",25.373233304095244
+"% of smell removals with a refactoring under Shetty and Sharma's rule, upper 95% CI",38.86789928838459
+% of removals with a refactoring on the code that had Rename Method,18.189403420942845
+% of method-naming violation removals with a refactoring on the code that had Rename Method,69.56521739130434
+% of removals with a refactoring on the code that had Move Method,6.88360450563204
+% of multifaceted abstraction removals with a refactoring on the code that had Move Method,39.53488372093023
+% of duplicated block removals with a refactoring on the code that had Extract Method,17.163120567375888
+% of removals with a refactoring on the code that had Extract Method,12.223612849395076
+Removals of insufficient modularization,31
+threats: % of introduced problems that remained at the merge with the second matching step,85.13240643165516

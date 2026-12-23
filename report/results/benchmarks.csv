@@ -1,0 +1,111 @@
+benchmark,model,harness,sub,accepted,runs
+Multi-SWE-bench,Claude-3.5-Sonnet(Oct),MSWE-agent,mswe/20250329_MSWE-agent_Claude-3.5-Sonnet(Oct),False,120
+Multi-SWE-bench,Claude-3.5-Sonnet(Oct),MagentLess,mswe/20250329_MagentLess_Claude-3.5-Sonnet(Oct),False,117
+Multi-SWE-bench,Claude-3.5-Sonnet(Oct),MopenHands,mswe/20250329_MopenHands_Claude-3.5-Sonnet(Oct),False,72
+Multi-SWE-bench,Claude-3.7-Sonnet,MSWE-agent,mswe/20250329_MSWE-agent_Claude-3.7-Sonnet,False,123
+Multi-SWE-bench,Claude-3.7-Sonnet,MagentLess,mswe/20250329_MagentLess_Claude-3.7-Sonnet,False,97
+Multi-SWE-bench,Claude-3.7-Sonnet,MopenHands,mswe/20250329_MopenHands_Claude-3.7-Sonnet,False,71
+Multi-SWE-bench,DeepSeek-R1,MSWE-agent,mswe/20250329_MSWE-agent_DeepSeek-R1,False,125
+Multi-SWE-bench,DeepSeek-R1,MagentLess,mswe/20250329_MagentLess_DeepSeek-R1,False,108
+Multi-SWE-bench,DeepSeek-R1,MopenHands,mswe/20250329_MopenHands_DeepSeek-R1,False,67
+Multi-SWE-bench,DeepSeek-V3,MSWE-agent,mswe/20250329_MSWE-agent_DeepSeek-V3,False,114
+Multi-SWE-bench,DeepSeek-V3,MagentLess,mswe/20250329_MagentLess_DeepSeek-V3,False,116
+Multi-SWE-bench,DeepSeek-V3,MopenHands,mswe/20250329_MopenHands_DeepSeek-V3,False,76
+Multi-SWE-bench,Doubao-1.5-pro,MSWE-agent,mswe/20250329_MSWE-agent_Doubao-1.5-pro,False,117
+Multi-SWE-bench,Doubao-1.5-pro,MagentLess,mswe/20250329_MagentLess_Doubao-1.5-pro,False,50
+Multi-SWE-bench,Doubao-1.5-pro,MopenHands,mswe/20250329_MopenHands_Doubao-1.5-pro,False,84
+Multi-SWE-bench,Doubao-1.5-thinking,MSWE-agent,mswe/20250426_MSWE-agent_Doubao-1.5-thinking,False,122
+Multi-SWE-bench,Doubao-1.5-thinking,MagentLess,mswe/20250426_MagentLess_Doubao-1.5-thinking,False,91
+Multi-SWE-bench,Doubao-1.5-thinking,MopenHands,mswe/20250426_MopenHands_Doubao-1.5-thinking,False,116
+Multi-SWE-bench,GPT-4o-1120,MSWE-agent,mswe/20250329_MSWE-agent_GPT-4o-1120,False,116
+Multi-SWE-bench,GPT-4o-1120,MagentLess,mswe/20250329_MagentLess_GPT-4o-1120,False,119
+Multi-SWE-bench,GPT-4o-1120,MopenHands,mswe/20250329_MopenHands_GPT-4o-1120,False,79
+Multi-SWE-bench,Gemini-2.5-Pro,MSWE-agent,mswe/20250426_MSWE-agent_Gemini-2.5-Pro,False,123
+Multi-SWE-bench,Gemini-2.5-Pro,MagentLess,mswe/20250426_MagentLess_Gemini-2.5-Pro,False,106
+Multi-SWE-bench,Gemini-2.5-Pro,MopenHands,mswe/20250426_MopenHands_Gemini-2.5-Pro,False,117
+Multi-SWE-bench,Llama-4-Maverick,MSWE-agent,mswe/20250426_MSWE-agent_Llama-4-Maverick,False,123
+Multi-SWE-bench,Llama-4-Maverick,MagentLess,mswe/20250426_MagentLess_Llama-4-Maverick,False,118
+Multi-SWE-bench,Llama-4-Maverick,MopenHands,mswe/20250426_MopenHands_Llama-4-Maverick,False,122
+Multi-SWE-bench,OpenAI-o1,MSWE-agent,mswe/20250329_MSWE-agent_OpenAI-o1,False,120
+Multi-SWE-bench,OpenAI-o1,MagentLess,mswe/20250329_MagentLess_OpenAI-o1,False,114
+Multi-SWE-bench,OpenAI-o1,MopenHands,mswe/20250329_MopenHands_OpenAI-o1,False,79
+Multi-SWE-bench,OpenAI-o3-mini-high,MSWE-agent,mswe/20250329_MSWE-agent_OpenAI-o3-mini-high,False,119
+Multi-SWE-bench,OpenAI-o3-mini-high,MagentLess,mswe/20250329_MagentLess_OpenAI-o3-mini-high,False,75
+Multi-SWE-bench,OpenAI-o3-mini-high,MopenHands,mswe/20250329_MopenHands_OpenAI-o3-mini-high,False,70
+Multi-SWE-bench,Qwen2.5-72B-Instruct,MSWE-agent,mswe/20250329_MSWE-agent_Qwen2.5-72B-Instruct,False,109
+Multi-SWE-bench,Qwen2.5-72B-Instruct,MagentLess,mswe/20250329_MagentLess_Qwen2.5-72B-Instruct,False,94
+Multi-SWE-bench,Qwen2.5-72B-Instruct,MopenHands,mswe/20250329_MopenHands_Qwen2.5-72B-Instruct,False,90
+SWE-bench Verified,Claude 3.5 Sonnet,AgentScope,swe/verified/20250206_agentscope,True,496
+SWE-bench Verified,Claude 3.5 Sonnet,Agentless,swe/verified/20241202_agentless-1.5_claude-3.5-sonnet-20241022,True,496
+SWE-bench Verified,Claude 3.5 Sonnet,AutoCodeRover,swe/verified/20241108_autocoderover-v2.0-claude-3-5-sonnet-20241022,True,495
+SWE-bench Verified,Claude 3.5 Sonnet,AutoCodeRover,swe/verified/20250122_autocoderover-v2.1-claude-3-5-sonnet-20241022,True,494
+SWE-bench Verified,Claude 3.5 Sonnet,Composio SWE-Kit,swe/verified/20241016_composio_swekit,True,499
+SWE-bench Verified,Claude 3.5 Sonnet,EPAM AI/Run,swe/verified/20241029_epam-ai-run-claude-3-5-sonnet,True,474
+SWE-bench Verified,Claude 3.5 Sonnet,Engine Labs,swe/verified/20241125_enginelabs,True,490
+SWE-bench Verified,Claude 3.5 Sonnet,Learn-by-interact,swe/verified/20250110_learn_by_interact_claude3.5,True,418
+SWE-bench Verified,Claude 3.5 Sonnet,OpenHands,swe/verified/20241029_OpenHands-CodeAct-2.1-sonnet-20241022,True,492
+SWE-bench Verified,Claude 3.5 Sonnet,Tools,swe/verified/20241022_tools_claude-3-5-sonnet-updated,True,480
+SWE-bench Verified,Claude 3.5 Sonnet,devlo,swe/verified/20241108_devlo,True,497
+SWE-bench Verified,Claude 3.7 Sonnet,Aime-coder,swe/verified/20250514_aime_coder,True,499
+SWE-bench Verified,Claude 3.7 Sonnet,SWE-agent,swe/verified/20250225_sweagent_claude-3-7-sonnet,True,494
+SWE-bench Verified,Claude 3.7 Sonnet,Tools,swe/verified/20250224_tools_claude-3-7-sonnet,True,499
+SWE-bench Verified,Claude 3.7 Sonnet,mini-SWE-agent,swe/bash-only/20250720_mini-v0.0.0-claude-3-7-sonnet-20250219,True,93
+SWE-bench Verified,Claude Haiku 4.5,mini-SWE-agent,swe/bash-only/20251125_mini-v1.17.1_claude-haiku-4-5-20251001,False,493
+SWE-bench Verified,Claude Haiku 4.5,mini-SWE-agent,swe/bash-only/20260217_mini-v2.0.0_claude-4-5-haiku-high,True,498
+SWE-bench Verified,Claude Opus 4,Tools,swe/verified/20250522_tools_claude-4-opus,True,499
+SWE-bench Verified,Claude Opus 4,mini-SWE-agent,swe/bash-only/20250802_mini-v1.0.0_claude-4-opus-20250514,True,479
+SWE-bench Verified,Claude Opus 4.5,OpenHands,swe/verified/20251127_openhands_claude-opus-4-5,True,497
+SWE-bench Verified,Claude Opus 4.5,Sonar Foundation Agent,swe/verified/20251205_sonar-foundation-agent_claude-opus-4-5,True,498
+SWE-bench Verified,Claude Opus 4.5,live-SWE-agent,swe/verified/20251215_livesweagent_claude-opus-4-5,True,495
+SWE-bench Verified,Claude Opus 4.5,mini-SWE-agent,swe/bash-only/20251124_mini-v1.16.0_claude-opus-4-5-20251101,True,491
+SWE-bench Verified,Claude Opus 4.5,mini-SWE-agent,swe/bash-only/20260217_mini-v2.0.0_claude-4-5-opus-high,True,490
+SWE-bench Verified,Claude Opus 4.6,mini-SWE-agent,swe/bash-only/20260217_mini-v2.0.0_claude-4-6-opus,True,490
+SWE-bench Verified,Claude Sonnet 4,Artemis Agent,swe/verified/20250924_artemis_agent_v2,True,486
+SWE-bench Verified,Claude Sonnet 4,Bloop,swe/verified/20250710_bloop,True,479
+SWE-bench Verified,Claude Sonnet 4,EPAM AI/Run,swe/verified/20250804_epam-ai-run-claude-4-sonnet,True,497
+SWE-bench Verified,Claude Sonnet 4,Harness AI,swe/verified/20250731_harness_ai,True,493
+SWE-bench Verified,Claude Sonnet 4,Lingxi,swe/verified/20250720_Lingxi-v1.5_claude-4-sonnet-20250514,True,498
+SWE-bench Verified,Claude Sonnet 4,OpenHands,swe/verified/20250524_openhands_claude_4_sonnet,True,499
+SWE-bench Verified,Claude Sonnet 4,SWE-agent,swe/verified/20250522_sweagent_claude-4-sonnet-20250514,True,499
+SWE-bench Verified,Claude Sonnet 4,Tools,swe/verified/20250522_tools_claude-4-sonnet,True,496
+SWE-bench Verified,Claude Sonnet 4,mini-SWE-agent,swe/bash-only/20250726_mini-v1.0.0_claude-sonnet-4-20250514,True,497
+SWE-bench Verified,Claude Sonnet 4.5,AIDE platform,swe/verified/20251102_aide-platform_claude4.5sonnet,False,492
+SWE-bench Verified,Claude Sonnet 4.5,Sonar Foundation Agent,swe/verified/20251103_sonar-foundation-agent_claude-sonnet-4-5,True,494
+SWE-bench Verified,Claude Sonnet 4.5,mini-SWE-agent,swe/bash-only/20250929_mini-v1.13.3_sonnet-4-5-20250929,True,492
+SWE-bench Verified,Claude Sonnet 4.5,mini-SWE-agent,swe/bash-only/20260217_mini-v2.0.0_claude-4-5-sonnet-high,True,496
+SWE-bench Verified,DeepSeek V3.2,mini-SWE-agent,swe/bash-only/20251201_mini-v1.17.1_deepseek-v3.2-reasoner,True,483
+SWE-bench Verified,DeepSeek V3.2,mini-SWE-agent,swe/bash-only/20260217_mini-v2.0.0_deepseek-3-2-high,True,493
+SWE-bench Verified,GLM 4.5,mini-SWE-agent,swe/bash-only/20250822_mini-v1.9.1_glm-4.5,True,482
+SWE-bench Verified,GLM 4.6,mini-SWE-agent,swe/bash-only/20251201_mini-v1.17.1_glm-4.6,True,468
+SWE-bench Verified,GLM 5,mini-SWE-agent,swe/bash-only/20260217_mini-v2.0.0_glm-5-high,True,486
+SWE-bench Verified,GPT-4o,Agentless,swe/verified/20241028_agentless-1.5_gpt4o,True,495
+SWE-bench Verified,GPT-4o,EPAM AI/Run,swe/verified/20240820_epam-ai-run-gpt-4o,True,477
+SWE-bench Verified,GPT-4o,SWE-agent,swe/verified/20240728_sweagent_gpt4o,True,444
+SWE-bench Verified,GPT-5,OpenHands,swe/verified/20250807_openhands_gpt5,True,498
+SWE-bench Verified,GPT-5,Prometheus,swe/verified/20250929_Prometheus_v1.2_gpt5,True,498
+SWE-bench Verified,GPT-5,Prometheus,swe/verified/20251015_Prometheus_v1.2.1_gpt5,True,498
+SWE-bench Verified,GPT-5,mini-SWE-agent,swe/bash-only/20250807_mini-v1.7.0_gpt-5,True,495
+SWE-bench Verified,GPT-5 mini,mini-SWE-agent,swe/bash-only/20250807_mini-v1.7.0_gpt-5-mini,True,484
+SWE-bench Verified,GPT-5 mini,mini-SWE-agent,swe/bash-only/20260217_mini-v2.0.0_gpt-5-mini,True,467
+SWE-bench Verified,GPT-5.1,mini-SWE-agent,swe/bash-only/20251120_mini-v1.15.0_gpt-5.1-2025-11-13,True,492
+SWE-bench Verified,GPT-5.1 Codex,mini-SWE-agent,swe/bash-only/20251124_mini-v1.16.0_gpt-5.1-codex,True,470
+SWE-bench Verified,GPT-5.2,mini-SWE-agent,swe/bash-only/20251211_mini-v1.17.2_gpt-5.2-2025-12-11,True,479
+SWE-bench Verified,GPT-5.2,mini-SWE-agent,swe/bash-only/20251211_mini-v1.17.2_gpt-5.2-2025-12-11-high,True,487
+SWE-bench Verified,GPT-5.2,mini-SWE-agent,swe/bash-only/20260217_mini-v2.0.0_gpt-5-2-high,True,499
+SWE-bench Verified,GPT-5.2 Codex,mini-SWE-agent,swe/bash-only/20260219_mini-v2.0.0_gpt-5-2-codex,True,499
+SWE-bench Verified,Gemini 2.0 Flash,mini-SWE-agent,swe/bash-only/20250726_mini-v1.0.0_gemini-2.0-flash,True,446
+SWE-bench Verified,Gemini 2.5 Flash,mini-SWE-agent,swe/bash-only/20250726_mini-v1.0.0_gemini-2.5-flash,True,321
+SWE-bench Verified,Gemini 2.5 Pro,mini-SWE-agent,swe/bash-only/20250726_mini-v1.0.0_gemini-2.5-pro,True,488
+SWE-bench Verified,Gemini 3 Flash,mini-SWE-agent,swe/bash-only/20251217_mini-v1.17.3_gemini-3-flash-preview,False,371
+SWE-bench Verified,Gemini 3 Flash,mini-SWE-agent,swe/bash-only/20260217_mini-v2.0.0_gemini-3-flash-high,True,494
+SWE-bench Verified,Gemini 3 Pro,live-SWE-agent,swe/verified/20251120_livesweagent_gemini-3-pro-preview,True,497
+SWE-bench Verified,Gemini 3 Pro,mini-SWE-agent,swe/bash-only/20251118_mini-v1.15.0_gemini-3-pro-preview-20251118,True,497
+SWE-bench Verified,Gemini 3 Pro,mini-SWE-agent,swe/bash-only/20260217_mini-v2.0.0_gemini-3-pro-high,False,465
+SWE-bench Verified,Kimi K2,Lingxi,swe/verified/20251014_Lingxi_kimi_k2,True,498
+SWE-bench Verified,Kimi K2,OpenHands,swe/verified/20250716_openhands_kimi_k2,True,499
+SWE-bench Verified,Kimi K2,SWE-agent,swe/verified/20250804_codesweep_sweagent_kimi_k2_instruct,True,480
+SWE-bench Verified,Kimi K2,mini-SWE-agent,swe/bash-only/20250807_mini-v1.7.0_kimi-k2-instruct,True,397
+SWE-bench Verified,Kimi K2 thinking,mini-SWE-agent,swe/bash-only/20251210_mini-v1.17.2_kimi-k2-thinking,True,487
+SWE-bench Verified,Kimi K2.5,mini-SWE-agent,swe/bash-only/20260217_mini-v2.0.0_kimi-k2-5-high,True,494
+SWE-bench Verified,Qwen3-Coder 480B,OpenHands,swe/verified/20250805-openhands-Qwen3-Coder-480B-A35B-Instruct,True,499
+SWE-bench Verified,Qwen3-Coder 480B,mini-SWE-agent,swe/bash-only/20250802_mini-v1.0.0_qwen3-coder-480b-a35b-instruct,True,472

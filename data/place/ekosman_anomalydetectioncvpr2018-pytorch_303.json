@@ -1,0 +1,1 @@
+{"id": "ekosman_anomalydetectioncvpr2018-pytorch_303", "status": "ok", "cfg": ["pylint"], "ci": ["ruff"], "setup": "none", "t1": [], "units": {"columns": ["k", "loc", "diff", "ring", "rtypes", "how", "ann", "rl", "cover", "enkind", "enhit"], "data": [[0, null, 1, null, null, null, false, false, null, null, null]]}, "comments": {"columns": ["k", "who", "before"], "data": []}}
